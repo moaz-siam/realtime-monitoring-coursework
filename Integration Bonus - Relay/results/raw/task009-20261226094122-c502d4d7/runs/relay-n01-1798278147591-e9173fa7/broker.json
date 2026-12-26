@@ -1,0 +1,8 @@
+{
+  "rabbitmq": "4.4.2",
+  "erlang": "29.2",
+  "managementPort": 15688,
+  "amqpPort": 5688,
+  "amqpHandshake": true,
+  "project": "relay-n01-1798278147591-e9173fa7"
+}

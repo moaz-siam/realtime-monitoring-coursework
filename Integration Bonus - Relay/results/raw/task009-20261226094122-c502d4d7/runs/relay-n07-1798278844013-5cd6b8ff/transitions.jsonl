@@ -1,0 +1,4 @@
+{"event":"producer-requested","epochMs":1798278848578,"pid":297769}
+{"event":"producer-exited","epochMs":1798278914065}
+{"event":"drain-start","epochMs":1798278914074}
+{"event":"drain-end","epochMs":1798278924075}

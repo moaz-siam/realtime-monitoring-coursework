@@ -1,0 +1,499 @@
+{
+  "receipts": [
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:1",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 1,
+      "receivedAtEpochMs": 1798126970782,
+      "producedAtEpochMs": 1798126970757,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:2",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 2,
+      "receivedAtEpochMs": 1798126970864,
+      "producedAtEpochMs": 1798126970856,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:3",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 3,
+      "receivedAtEpochMs": 1798126970967,
+      "producedAtEpochMs": 1798126970956,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:4",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 4,
+      "receivedAtEpochMs": 1798126971067,
+      "producedAtEpochMs": 1798126971056,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:5",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 5,
+      "receivedAtEpochMs": 1798126971167,
+      "producedAtEpochMs": 1798126971155,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:6",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 6,
+      "receivedAtEpochMs": 1798126971268,
+      "producedAtEpochMs": 1798126971255,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:7",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 7,
+      "receivedAtEpochMs": 1798126971364,
+      "producedAtEpochMs": 1798126971355,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:8",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 8,
+      "receivedAtEpochMs": 1798126971465,
+      "producedAtEpochMs": 1798126971455,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:9",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 9,
+      "receivedAtEpochMs": 1798126971562,
+      "producedAtEpochMs": 1798126971555,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:10",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 10,
+      "receivedAtEpochMs": 1798126971673,
+      "producedAtEpochMs": 1798126971655,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:11",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 11,
+      "receivedAtEpochMs": 1798126971765,
+      "producedAtEpochMs": 1798126971755,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:12",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 12,
+      "receivedAtEpochMs": 1798126971882,
+      "producedAtEpochMs": 1798126971859,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:13",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 13,
+      "receivedAtEpochMs": 1798126971983,
+      "producedAtEpochMs": 1798126971958,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:14",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 14,
+      "receivedAtEpochMs": 1798126972071,
+      "producedAtEpochMs": 1798126972055,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:15",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 15,
+      "receivedAtEpochMs": 1798126972186,
+      "producedAtEpochMs": 1798126972158,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:16",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 16,
+      "receivedAtEpochMs": 1798126972291,
+      "producedAtEpochMs": 1798126972267,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:17",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 17,
+      "receivedAtEpochMs": 1798126972403,
+      "producedAtEpochMs": 1798126972357,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:18",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 18,
+      "receivedAtEpochMs": 1798126972475,
+      "producedAtEpochMs": 1798126972455,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:19",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 19,
+      "receivedAtEpochMs": 1798126972596,
+      "producedAtEpochMs": 1798126972558,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:20",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 20,
+      "receivedAtEpochMs": 1798126972667,
+      "producedAtEpochMs": 1798126972655,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:21",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 21,
+      "receivedAtEpochMs": 1798126972777,
+      "producedAtEpochMs": 1798126972755,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:22",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 22,
+      "receivedAtEpochMs": 1798126977769,
+      "producedAtEpochMs": 1798126972855,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:23",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 23,
+      "receivedAtEpochMs": 1798126977779,
+      "producedAtEpochMs": 1798126972956,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:24",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 24,
+      "receivedAtEpochMs": 1798126977793,
+      "producedAtEpochMs": 1798126973056,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:25",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 25,
+      "receivedAtEpochMs": 1798126977809,
+      "producedAtEpochMs": 1798126973155,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:26",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 26,
+      "receivedAtEpochMs": 1798126977822,
+      "producedAtEpochMs": 1798126973257,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:27",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 27,
+      "receivedAtEpochMs": 1798126977829,
+      "producedAtEpochMs": 1798126973357,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:28",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 28,
+      "receivedAtEpochMs": 1798126977842,
+      "producedAtEpochMs": 1798126973455,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:29",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 29,
+      "receivedAtEpochMs": 1798126977862,
+      "producedAtEpochMs": 1798126973555,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:30",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 30,
+      "receivedAtEpochMs": 1798126977881,
+      "producedAtEpochMs": 1798126973655,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:31",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 31,
+      "receivedAtEpochMs": 1798126977884,
+      "producedAtEpochMs": 1798126973755,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:32",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 32,
+      "receivedAtEpochMs": 1798126977895,
+      "producedAtEpochMs": 1798126973855,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:33",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 33,
+      "receivedAtEpochMs": 1798126977903,
+      "producedAtEpochMs": 1798126973963,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:34",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 34,
+      "receivedAtEpochMs": 1798126977911,
+      "producedAtEpochMs": 1798126974055,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:35",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 35,
+      "receivedAtEpochMs": 1798126977941,
+      "producedAtEpochMs": 1798126974156,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:36",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 36,
+      "receivedAtEpochMs": 1798126977959,
+      "producedAtEpochMs": 1798126974273,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:37",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 37,
+      "receivedAtEpochMs": 1798126977984,
+      "producedAtEpochMs": 1798126974357,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:38",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 38,
+      "receivedAtEpochMs": 1798126978023,
+      "producedAtEpochMs": 1798126974458,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:39",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 39,
+      "receivedAtEpochMs": 1798126978055,
+      "producedAtEpochMs": 1798126974555,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:40",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 40,
+      "receivedAtEpochMs": 1798126978090,
+      "producedAtEpochMs": 1798126974655,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:41",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 41,
+      "receivedAtEpochMs": 1798126978108,
+      "producedAtEpochMs": 1798126974757,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:42",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 42,
+      "receivedAtEpochMs": 1798126978125,
+      "producedAtEpochMs": 1798126974856,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:43",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 43,
+      "receivedAtEpochMs": 1798126978138,
+      "producedAtEpochMs": 1798126974955,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:44",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 44,
+      "receivedAtEpochMs": 1798126978152,
+      "producedAtEpochMs": 1798126975055,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:45",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 45,
+      "receivedAtEpochMs": 1798126978178,
+      "producedAtEpochMs": 1798126975155,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:46",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 46,
+      "receivedAtEpochMs": 1798126978244,
+      "producedAtEpochMs": 1798126975255,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:47",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 47,
+      "receivedAtEpochMs": 1798126978312,
+      "producedAtEpochMs": 1798126975356,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:48",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 48,
+      "receivedAtEpochMs": 1798126978362,
+      "producedAtEpochMs": 1798126975455,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:49",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 49,
+      "receivedAtEpochMs": 1798126978411,
+      "producedAtEpochMs": 1798126975555,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:50",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 50,
+      "receivedAtEpochMs": 1798126978456,
+      "producedAtEpochMs": 1798126975656,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:51",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 51,
+      "receivedAtEpochMs": 1798126978504,
+      "producedAtEpochMs": 1798126975755,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:52",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 52,
+      "receivedAtEpochMs": 1798126978550,
+      "producedAtEpochMs": 1798126975855,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:53",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 53,
+      "receivedAtEpochMs": 1798126978604,
+      "producedAtEpochMs": 1798126975956,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:54",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 54,
+      "receivedAtEpochMs": 1798126978652,
+      "producedAtEpochMs": 1798126976055,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:55",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 55,
+      "receivedAtEpochMs": 1798126978698,
+      "producedAtEpochMs": 1798126976163,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:56",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 56,
+      "receivedAtEpochMs": 1798126978747,
+      "producedAtEpochMs": 1798126976255,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:57",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 57,
+      "receivedAtEpochMs": 1798126978791,
+      "producedAtEpochMs": 1798126976356,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:58",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 58,
+      "receivedAtEpochMs": 1798126978835,
+      "producedAtEpochMs": 1798126976463,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:59",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 59,
+      "receivedAtEpochMs": 1798126978885,
+      "producedAtEpochMs": 1798126976555,
+      "duplicate": false
+    },
+    {
+      "eventId": "l07-20261224154240-d9e5fe21-01:60",
+      "streamId": "l07-20261224154240-d9e5fe21-01",
+      "cursor": 60,
+      "receivedAtEpochMs": 1798126978944,
+      "producedAtEpochMs": 1798126976656,
+      "duplicate": false
+    }
+  ],
+  "states": [
+    {
+      "state": "Connected",
+      "epochMs": 1798126969506
+    }
+  ],
+  "invalid": 0,
+  "handshakes": [
+    {
+      "requestId": "825561.6",
+      "responseStatus": 101,
+      "timestamp": 26585.269271
+    }
+  ],
+  "errors": []
+}

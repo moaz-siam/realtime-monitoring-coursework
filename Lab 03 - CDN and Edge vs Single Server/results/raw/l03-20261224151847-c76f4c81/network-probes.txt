@@ -1,0 +1,31 @@
+$ ping -n -c 4 -W 2 -w 12 cdn.jsdelivr.net
+Exit: 0
+STDOUT
+PING cdn.jsdelivr.net.cdn.cloudflare.net (104.16.179.112) 56(84) bytes of data.
+64 bytes from 104.16.179.112: icmp_seq=1 ttl=1 time=5.55 ms
+64 bytes from 104.16.179.112: icmp_seq=2 ttl=1 time=9.00 ms
+64 bytes from 104.16.179.112: icmp_seq=3 ttl=1 time=8.00 ms
+64 bytes from 104.16.179.112: icmp_seq=4 ttl=1 time=5.72 ms
+
+--- cdn.jsdelivr.net.cdn.cloudflare.net ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3003ms
+rtt min/avg/max/mdev = 5.552/7.067/8.995/1.475 ms
+
+STDERR
+
+
+$ ping -n -c 4 -W 2 -w 12 192.0.2.10
+Exit: 0
+STDOUT
+PING 192.0.2.10 (192.0.2.10) 56(84) bytes of data.
+64 bytes from 192.0.2.10: icmp_seq=1 ttl=1 time=232 ms
+64 bytes from 192.0.2.10: icmp_seq=2 ttl=1 time=234 ms
+64 bytes from 192.0.2.10: icmp_seq=3 ttl=1 time=298 ms
+64 bytes from 192.0.2.10: icmp_seq=4 ttl=1 time=321 ms
+
+--- 192.0.2.10 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3003ms
+rtt min/avg/max/mdev = 232.222/271.308/321.366/39.225 ms
+
+STDERR
+

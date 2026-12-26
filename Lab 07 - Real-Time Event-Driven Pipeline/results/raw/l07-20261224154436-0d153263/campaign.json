@@ -1,0 +1,88 @@
+{
+  "id": "l07-20261224154436-0d153263",
+  "mode": "benchmark",
+  "plan": {
+    "seed": 202607,
+    "rate": 10,
+    "intervalMs": 100,
+    "warmupSeconds": 5,
+    "measuredSeconds": 60,
+    "stopSecond": 20,
+    "restartSecond": 40,
+    "drainSeconds": 30,
+    "sampleMs": 1000
+  },
+  "kinds": [
+    "base",
+    "base",
+    "base",
+    "recovery",
+    "recovery"
+  ],
+  "order": [
+    "l07-20261224154436-0d153263-01",
+    "l07-20261224154436-0d153263-02",
+    "l07-20261224154436-0d153263-03",
+    "l07-20261224154436-0d153263-04",
+    "l07-20261224154436-0d153263-05"
+  ],
+  "status": "complete",
+  "startedAtUtc": "2026-12-24T15:44:36.198Z",
+  "command": "npm run benchmark:lab7",
+  "sourceFingerprint": "b533b9c0ffb8a373e4e8b4883a3fb147f1358fa3142368efa47acc8fbdb119d5",
+  "fingerprintMethod": "Sorted relative paths and SHA-256, excluding installed and generated output",
+  "versions": {
+    "node": "v24.15.0",
+    "npm": "11.12.1",
+    "@nestjs/common": "12.7.6",
+    "@nestjs/core": "12.7.6",
+    "@nestjs/platform-express": "12.7.6",
+    "@nestjs/platform-ws": "12.7.6",
+    "@nestjs/websockets": "12.7.6",
+    "amqplib": "2.4.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.2",
+    "ws": "8.23.4",
+    "@types/amqplib": "2.2.1",
+    "@types/node": "24.10.1",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/ws": "8.18.2",
+    "@vitejs/plugin-react": "6.4.0",
+    "playwright": "1.66.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.6",
+    "chrome": "159.0.8154.58"
+  },
+  "environment": {
+    "os": "\"Fedora Linux 44 (Workstation Edition)\"",
+    "release": "7.3.8-200.fc44.x86_64",
+    "arch": "x64",
+    "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+    "ramBytes": 24850571264
+  },
+  "broker": {
+    "project": "l07-20261224154436-0d153263",
+    "socket": "unix:///var/run/docker.sock",
+    "daemon": "Fedora Linux 44 (Workstation Edition)|29.10.1",
+    "version": "29.10.1",
+    "composeVersion": "5.8.1",
+    "id": "0b2117d4a70bbff1078c0a920c9520cd7f946a1c8d0102327f7d514dc44a4652",
+    "image": "rabbitmq:4.4.2-management-alpine@sha256:6d46b6db6905068152b2930d3301ec7a8ab5ed4b287e2c8f57f23c86a338cd5a",
+    "rabbitmq": "4.4.2",
+    "erlang": "29.2",
+    "ports": {
+      "amqp": 5677,
+      "http": 15677,
+      "gateway": 4320
+    }
+  },
+  "cleanup": {
+    "containers": "",
+    "volumes": "",
+    "networks": ""
+  },
+  "finishedAtUtc": "2026-12-24T15:50:36.027Z"
+}

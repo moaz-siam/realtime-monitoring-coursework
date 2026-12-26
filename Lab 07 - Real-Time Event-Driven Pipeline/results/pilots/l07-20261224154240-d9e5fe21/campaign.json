@@ -1,0 +1,80 @@
+{
+  "id": "l07-20261224154240-d9e5fe21",
+  "mode": "pilot",
+  "plan": {
+    "seed": 202607,
+    "rate": 10,
+    "intervalMs": 100,
+    "warmupSeconds": 1,
+    "measuredSeconds": 5,
+    "stopSecond": 1,
+    "restartSecond": 3,
+    "drainSeconds": 30,
+    "sampleMs": 1000
+  },
+  "kinds": [
+    "recovery"
+  ],
+  "order": [
+    "l07-20261224154240-d9e5fe21-01"
+  ],
+  "status": "complete",
+  "startedAtUtc": "2026-12-24T15:42:40.151Z",
+  "command": "npm run pilot",
+  "sourceFingerprint": "74cc141b62733fb93e5fd36feefb944e98a81d55d723c3f8148e4d6af08f0cc8",
+  "fingerprintMethod": "Sorted relative paths and SHA-256, excluding installed and generated output",
+  "versions": {
+    "node": "v24.15.0",
+    "npm": "11.12.1",
+    "@nestjs/common": "12.7.6",
+    "@nestjs/core": "12.7.6",
+    "@nestjs/platform-express": "12.7.6",
+    "@nestjs/platform-ws": "12.7.6",
+    "@nestjs/websockets": "12.7.6",
+    "amqplib": "2.4.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.2",
+    "ws": "8.23.4",
+    "@types/amqplib": "2.2.1",
+    "@types/node": "24.10.1",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/ws": "8.18.2",
+    "@vitejs/plugin-react": "6.4.0",
+    "playwright": "1.66.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.6",
+    "chrome": "159.0.8154.58"
+  },
+  "environment": {
+    "os": "\"Fedora Linux 44 (Workstation Edition)\"",
+    "release": "7.3.8-200.fc44.x86_64",
+    "arch": "x64",
+    "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+    "ramBytes": 24850571264
+  },
+  "broker": {
+    "project": "l07-20261224154240-d9e5fe21",
+    "socket": "unix:///var/run/docker.sock",
+    "daemon": "Fedora Linux 44 (Workstation Edition)|29.10.1",
+    "version": "29.10.1",
+    "composeVersion": "5.8.1",
+    "id": "09407f33f04e3388e059710a90a91220e5a8fabef0659df937de07930fb6ca7f",
+    "image": "rabbitmq:4.4.2-management-alpine@sha256:6d46b6db6905068152b2930d3301ec7a8ab5ed4b287e2c8f57f23c86a338cd5a",
+    "rabbitmq": "4.4.2",
+    "erlang": "29.2",
+    "ports": {
+      "amqp": 5677,
+      "http": 15677,
+      "gateway": 4320
+    }
+  },
+  "cleanup": {
+    "containers": "",
+    "volumes": "",
+    "networks": ""
+  },
+  "finishedAtUtc": "2026-12-24T15:43:07.025Z"
+}

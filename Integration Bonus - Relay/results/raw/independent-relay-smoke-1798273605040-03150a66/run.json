@@ -1,0 +1,26 @@
+{
+  "runId": "relay-smoke-1798273605040-03150a66",
+  "mode": "smoke",
+  "rate": 10,
+  "count": 320,
+  "warm": 0,
+  "seed": 202609,
+  "ports": [
+    4470,
+    4471,
+    4472,
+    4473,
+    5788,
+    15788
+  ],
+  "startedAt": "2026-12-26T08:26:45.064Z",
+  "shell": "http://127.0.0.1:4470",
+  "remotes": {
+    "monitoring": "http://127.0.0.1:4471",
+    "analytics": "http://127.0.0.1:4472",
+    "alerts": "http://127.0.0.1:4473"
+  },
+  "node": "v24.15.0",
+  "os": "PRETTY_NAME=\"Fedora Linux 44 (Workstation Edition)\"",
+  "clock": "single Fedora host; epoch millisecond correlation and browser monotonic receipt-to-commit"
+}

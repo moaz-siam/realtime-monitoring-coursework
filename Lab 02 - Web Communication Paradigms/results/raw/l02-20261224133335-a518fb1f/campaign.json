@@ -1,0 +1,91 @@
+{
+  "campaignId": "l02-20261224133335-a518fb1f",
+  "scenarioId": "L02-TRANSPORT",
+  "protocolVersion": "1.0",
+  "seed": 202602,
+  "warmupEvents": 5,
+  "measuredEvents": 60,
+  "intervalMs": 1000,
+  "startDelayMs": 3500,
+  "drainMs": 2000,
+  "pollPhasesMs": [
+    250,
+    500,
+    750
+  ],
+  "order": [
+    [
+      "rest",
+      "sse",
+      "ws"
+    ],
+    [
+      "sse",
+      "ws",
+      "rest"
+    ],
+    [
+      "ws",
+      "rest",
+      "sse"
+    ]
+  ],
+  "status": "incomplete",
+  "completedRunIds": [
+    "l02-20261224133335-a518fb1f-01",
+    "l02-20261224133335-a518fb1f-02"
+  ],
+  "commands": [
+    "npm ci --no-fund",
+    "npm run typecheck",
+    "npm run build",
+    "npm test",
+    "npm run benchmark:lab2",
+    "npm run summarize"
+  ],
+  "startedAtUtc": "2026-12-24T13:33:35.331Z",
+  "environment": {
+    "os": "Fedora Linux 44 (Workstation Edition)",
+    "kernel": "7.3.8-200.fc44.x86_64",
+    "architecture": "x64",
+    "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+    "logicalCpus": 8,
+    "memoryBytes": 24850571264,
+    "network": "loopback, no throttling",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    }
+  },
+  "fingerprintMethod": "SHA-256 of ordered relative source paths and SHA-256 per file; excludes node_modules, dist and Git metadata",
+  "gitRevision": null,
+  "dirty": true,
+  "workingTreeFingerprint": "9503350aaaf061ad4c914ea54587553c1258c6824131c0d14b81547de9446696",
+  "buildIds": {
+    "backendEntry": "e21b984e4f38206607bebc3175206dafc7472009b06ba6f51836a8a98ed6786d",
+    "frontend": "b5b47aa17e8802cbb870af8a992081c40b4967bcb19ac1dde32057f44c278725"
+  },
+  "toolVersions": {
+    "node": "v24.15.0",
+    "npm": "11.12.1",
+    "browser": "159.0.8154.58",
+    "@nestjs/common": "12.7.6",
+    "@nestjs/core": "12.7.6",
+    "@nestjs/platform-express": "12.7.6",
+    "@nestjs/platform-ws": "12.7.6",
+    "@nestjs/websockets": "12.7.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.2",
+    "ws": "8.23.4",
+    "@types/node": "24.10.1",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/ws": "8.18.2",
+    "@vitejs/plugin-react": "6.4.0",
+    "playwright": "1.66.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.6"
+  }
+}

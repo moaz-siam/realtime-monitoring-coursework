@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-26T09:58:09.158Z",
+  "states": {
+    "gateway": "stopped",
+    "analytics": "stopped",
+    "alerts": "stopped",
+    "remote-monitoring": "stopped",
+    "remote-analytics": "stopped",
+    "remote-alerts": "stopped",
+    "producer": "stopped"
+  },
+  "composeProjectRemoved": true
+}

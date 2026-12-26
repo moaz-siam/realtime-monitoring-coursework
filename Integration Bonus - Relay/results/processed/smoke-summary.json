@@ -1,0 +1,255 @@
+{
+  "runId": "relay-smoke-1798273578755-7ff107e1",
+  "scope": "functional only",
+  "confirmed": 320,
+  "traceCounts": {
+    "analytics": 320,
+    "alerts": 320,
+    "gateway": 320,
+    "receipts": 320,
+    "commits": 320
+  },
+  "sharedEventId": "relay-smoke-1798273578755-7ff107e1:17",
+  "duplicateFrames": 0,
+  "cdn": {
+    "runId": "relay-smoke-1798273578755-7ff107e1",
+    "clientId": "primary",
+    "kind": "chart-body",
+    "epochMs": 1798273583203,
+    "url": "https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js",
+    "status": 200,
+    "protocol": "h2",
+    "headers": {
+      "cache-control": "public, max-age=31536000, s-maxage=31536000, immutable",
+      "age": "3346382",
+      "x-cache": "HIT",
+      "cf-cache-status": "HIT",
+      "content-encoding": "br",
+      "content-type": "application/javascript; charset=utf-8"
+    },
+    "decodedBytes": 208522,
+    "sha256": "48444a82d4edcb5bec0f1965faacdde18d9c17db3063d042abada2f705c9f54a"
+  },
+  "fallback": {
+    "runId": "relay-smoke-1798273578755-7ff107e1",
+    "clientId": "cdn-blocked",
+    "kind": "chart-body",
+    "epochMs": 1798273620173,
+    "url": "http://127.0.0.1:4370/vendor/chart.umd.min.js",
+    "status": 200,
+    "protocol": "http/1.1",
+    "headers": {
+      "cache-control": "no-store",
+      "age": null,
+      "x-cache": null,
+      "cf-cache-status": null,
+      "content-encoding": null,
+      "content-type": "text/javascript; charset=utf-8"
+    },
+    "decodedBytes": 208522,
+    "sha256": "48444a82d4edcb5bec0f1965faacdde18d9c17db3063d042abada2f705c9f54a"
+  },
+  "transportTransitions": {
+    "rest": {
+      "pre": 18,
+      "post": 23
+    },
+    "sse": {
+      "pre": 23,
+      "post": 25
+    },
+    "ws": {
+      "pre": 25,
+      "post": 26
+    }
+  },
+  "worker": {
+    "readyBeforeRestart": 14,
+    "readyAfterCatchUp": 0,
+    "publishedWhileAbsent": 15,
+    "alertsCommittedWhileAbsent": 15
+  },
+  "redeployment": {
+    "before": {
+      "shell": {
+        "digest": "c078df8a2d06cd370de33ee67d10d67d5e99ddce02356560e91f824de914b3e8",
+        "files": 23
+      },
+      "monitoring": {
+        "digest": "874577576131b97cec09aa6aec9b53f338bfc531cf6ca9426ae587720d075c99",
+        "files": 15
+      },
+      "analytics": {
+        "digest": "5393e1a345f1cf3dea52ad9fa36fc6195778b6bd18e1e493e9181869b590a2e0",
+        "files": 15
+      },
+      "alerts": {
+        "digest": "d2857172376bd8b80ae63bfbcf7e476eaaf0e305bc961cdf45b0420facbf1d6c",
+        "files": 15
+      }
+    },
+    "after": {
+      "shell": {
+        "digest": "c078df8a2d06cd370de33ee67d10d67d5e99ddce02356560e91f824de914b3e8",
+        "files": 23
+      },
+      "monitoring": {
+        "digest": "874577576131b97cec09aa6aec9b53f338bfc531cf6ca9426ae587720d075c99",
+        "files": 15
+      },
+      "analytics": {
+        "digest": "6ad3785a0c2e4f1ac0e133c63d34497b0ce3fec0b112231c154e249da788aa9f",
+        "files": 15
+      },
+      "alerts": {
+        "digest": "d2857172376bd8b80ae63bfbcf7e476eaaf0e305bc961cdf45b0420facbf1d6c",
+        "files": 15
+      }
+    },
+    "revisions": {
+      "analytics": "1.0.1",
+      "monitoring": "1.0.0",
+      "alerts": "1.0.0"
+    },
+    "remoteUrl": "http://127.0.0.1:4372/remoteEntry.js"
+  },
+  "snapshotStates": [
+    {
+      "scenario": "healthy",
+      "clientId": "primary",
+      "state": "fresh",
+      "attemptOutcomes": [
+        "fresh"
+      ],
+      "snapshotId": "relay-smoke-1798273578755-7ff107e1:0:1798273583136"
+    },
+    {
+      "scenario": "transient",
+      "clientId": "primary",
+      "state": "fresh",
+      "attemptOutcomes": [
+        "timeout",
+        "http-error",
+        "fresh"
+      ],
+      "snapshotId": "relay-smoke-1798273578755-7ff107e1:320:1798273617919"
+    },
+    {
+      "scenario": "unavailable",
+      "clientId": "primary",
+      "state": "stale",
+      "attemptOutcomes": [
+        "http-error",
+        "http-error",
+        "http-error",
+        "http-error"
+      ],
+      "snapshotId": "relay-smoke-1798273578755-7ff107e1:320:1798273617919"
+    },
+    {
+      "scenario": "healthy",
+      "clientId": "primary",
+      "state": "stale",
+      "attemptOutcomes": [
+        "network-error",
+        "network-error",
+        "network-error",
+        "network-error"
+      ],
+      "snapshotId": "relay-smoke-1798273578755-7ff107e1:320:1798273617919"
+    },
+    {
+      "scenario": "healthy",
+      "clientId": "primary",
+      "state": "fresh",
+      "attemptOutcomes": [
+        "fresh"
+      ],
+      "snapshotId": "relay-smoke-1798273578755-7ff107e1:320:1798273619611"
+    },
+    {
+      "scenario": "healthy",
+      "clientId": "cdn-blocked",
+      "state": "fresh",
+      "attemptOutcomes": [
+        "fresh"
+      ],
+      "snapshotId": "relay-smoke-1798273578755-7ff107e1:320:1798273619856"
+    },
+    {
+      "scenario": "healthy",
+      "clientId": "cdn-blocked",
+      "state": "unavailable",
+      "attemptOutcomes": [
+        "network-error",
+        "network-error",
+        "network-error",
+        "network-error"
+      ],
+      "snapshotId": null
+    },
+    {
+      "scenario": "healthy",
+      "clientId": "cdn-blocked",
+      "state": "fresh",
+      "attemptOutcomes": [
+        "fresh"
+      ],
+      "snapshotId": "relay-smoke-1798273578755-7ff107e1:320:1798273621321"
+    },
+    {
+      "scenario": "healthy",
+      "clientId": "analytics-revision",
+      "state": "fresh",
+      "attemptOutcomes": [
+        "fresh"
+      ],
+      "snapshotId": "relay-smoke-1798273578755-7ff107e1:320:1798273621984"
+    },
+    {
+      "scenario": "healthy",
+      "clientId": "remote-analytics-unavailable",
+      "state": "fresh",
+      "attemptOutcomes": [
+        "fresh"
+      ],
+      "snapshotId": "relay-smoke-1798273578755-7ff107e1:320:1798273623099"
+    }
+  ],
+  "artifacts": {
+    "alerts-deliveries.jsonl": "3012104069b7370f2c4a78668c2eea3312d6c9637947255a6609ab8d4921ba24",
+    "alerts-journal.jsonl": "b99f81e3bad3a6ef137fd03470dc3d6c2f7d52621eb4e0a470cf2c20e9968652",
+    "alerts.log": "eec5cecab16e21502f8708d91dc091b08fd74d0a833662e8f6312ec083fe9eb4",
+    "analytics-degraded.png": "b5438089bb7be92ff622fa9b7b3808ac797971692ca4f8a5bc5692556f8c6441",
+    "analytics-deliveries.jsonl": "41de26943531d468d742ab0cf6f3a65373753b9bc0a2aec380cd9114ce004923",
+    "analytics-journal.jsonl": "130fcac75650a60cb4cd833ecb8c80ddcc8127bf065a7d5b003c490976b5e3b6",
+    "analytics.log": "dea15d7b43f1a25c16fbc1230fd1177fd20fef0601e23dddb0b783056f491837",
+    "broker.json": "27b648910bb2ee7728e8422c017722305068a508b2c91d3b92f60578c30c69b1",
+    "browser.jsonl": "45a54a286f13de5e1e999b9e36b435a278837ec75aab7bd491ceb9ddb624f265",
+    "cdn-fallback.png": "16088def56785581d612e64163f5efb1d3f66f189e49c78058e8552c6559d530",
+    "cleanup.json": "1970c8bd197fccd95558cf8a01cc6c71045db10c818ba315e8faf690deadbba8",
+    "desktop-1440.png": "32d983ec337882dbceb13f2f7051876c18ae711c8553b5a45a10b19b34344a6b",
+    "gateway.jsonl": "c0ada3070f71f8dd766e07408a0137a750c229c4e247a780f313d76c3d8fd566",
+    "gateway.log": "9f90fdd44d047d2f26dbb52943e2804abf0e9276c9dab7f6c83672e0c8025ef4",
+    "health.jsonl": "62f6224bdd97bf6122eb6027c6e78f874135533dc8809630260273690272e05e",
+    "independent-analytics-revision.png": "0e7f1605ea189ebc31c8b08f01ab4feb3653620cbf27032dd6a6eace5ffa9efa",
+    "network.jsonl": "368c229196129881be6976592170aa9fdb7e8ef6b00159c1b8d908c1c30bbb59",
+    "producer.jsonl": "faa3d426ec95980044647d50e7a2f229b8f345d65f6011b3d9439caa18a475b1",
+    "producer.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "remote-alerts.log": "7d795db98f9bc8ec8b98c45300e25c8ac28a22d1d8288b83d4a4d9e2ecefbf18",
+    "remote-analytics-unavailable.png": "30c12363a588ac27d48fb2edcec206d134a0e2b47e55e1e618c34f129c5038fb",
+    "remote-analytics.log": "e4073fe2e2a9c5dc4b8096f58f903455ea53321d1e3f2e75638210ac48957c93",
+    "remote-monitoring.log": "51973faa8d65f89203d705382239b8c30b604bfca56e3d54e202f020d6042862",
+    "roles.json": "319d63505342965c4c9571d2ab7419b37239a6d16147b5ceb3b523f43494b597",
+    "run.json": "a62c2b89fc8e20ee026cea55deba1951c3f3f3c92be6732262e2d45e8327fa4a",
+    "smoke.json": "ad80f7b6d96cea8132f79da25a11d16f63df6db36905faa074e7556b4d38b3a7",
+    "snapshot-empty-offline.png": "d3d05b5970895d4ab8c200ef15520ba2302e496e1c31e566e881e910b00f13d7",
+    "snapshot-stale-offline.png": "f6b9d24534a22c883263bc1bf0eadfad9a016785012ed1530fa4c14ef6e943f7",
+    "snapshot-stale-online.png": "50cf3d5205fc57a3dd3752c024d24869bf6f4afe91e129cc727fd69b93be2380",
+    "snapshots.jsonl": "ecb286bf670e763b0880363994f107e6ab545daa556f52a99d5c0f6f9e54f247",
+    "transitions.jsonl": "e00f8ec63b9353e8a69935d9aebd042cba799fb57c3b118f2259115c69ed6e62",
+    "viewport-1280.png": "e0495ab7ee6cb1dbfc9aa7be56749745ffc98338798e6ac486b73fc36523a33f",
+    "viewport-390.png": "8e1b046327303688f897b1c4db4fd7a5379cac657786618b95aa5fff1a5fa342",
+    "viewport-768.png": "2ce8b6cc709b753407c4e347c83e50ca75b6fdccd4ba350fb01e57badf2c1b4d"
+  }
+}

@@ -1,0 +1,11 @@
+entry,phase,duration_seconds,receipts,receipts_per_second
+F01,pre-stop,20.001,200,9.9995
+F01,stopping,0.009,0,0.0
+F01,absent,19.99,0,0.0
+F01,starting,0.383,20,52.219321
+F01,post-ready,19.617,380,19.370954
+F02,pre-stop,20.001,200,9.9995
+F02,stopping,0.024,0,0.0
+F02,absent,19.976,0,0.0
+F02,starting,0.384,16,41.666667
+F02,post-ready,19.615,384,19.576854

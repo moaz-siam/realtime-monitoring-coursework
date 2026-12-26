@@ -1,0 +1,27 @@
+flowchart LR
+  P["NestJS producer · seeded telemetry"]
+  X["RabbitMQ durable fanout"]
+  AQ["Durable Analytics queue"]
+  LQ["Durable Alerts queue"]
+  A["Analytics worker · journal, confirm, ack"]
+  L["Alerts worker · journal, confirm, ack"]
+  R["Durable result queue"]
+  G["NestJS gateway · event-ID join · cursor · replay"]
+  S["React shell · one active transport"]
+  M1["Monitoring remote"]
+  M2["Analytics remote"]
+  M3["Alerts remote"]
+  CDN["jsDelivr · Chart.js 4.5.1 · SRI"]
+  Local["Shell origin · exact fallback bytes"]
+  Snap["Protected GET /api/snapshot · timeout, retry, cache"]
+  P -->|Lab 07 persistent and confirmed| X
+  X --> AQ --> A --> R
+  X --> LQ --> L --> R
+  R --> G
+  G -->|Lab 02 WebSocket, SSE or REST| S
+  S -->|Lab 04 shared read model| M1
+  S --> M2
+  S --> M3
+  CDN -.->|Lab 03 executable asset| M2
+  Local -.->|Fallback on CDN failure| M2
+  G -.->|Canonical snapshot| Snap -.->|Lab 08 reconcile by cursor| S

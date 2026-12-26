@@ -1,0 +1,16 @@
+{
+  "notes": [
+    {
+      "epochMs": 1798119478753,
+      "transport": "sse",
+      "status": "Connecting"
+    },
+    {
+      "epochMs": 1798119478770,
+      "transport": "sse",
+      "status": "Connected"
+    }
+  ],
+  "errors": [],
+  "invalid": 0
+}

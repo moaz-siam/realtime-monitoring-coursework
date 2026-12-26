@@ -1,0 +1,478 @@
+{
+  "seed": 202608,
+  "logicalCount": 20,
+  "spacingMs": 250,
+  "delayMs": 1500,
+  "timeoutMs": 1000,
+  "backoffMs": [
+    100,
+    200,
+    400
+  ],
+  "watchdogMs": 10000,
+  "initialPermutation": [
+    18,
+    19,
+    12,
+    1,
+    13,
+    14,
+    9,
+    4,
+    20,
+    8,
+    7,
+    17,
+    5,
+    11,
+    6,
+    16,
+    2,
+    15,
+    10,
+    3
+  ],
+  "retryProbability": 0.3,
+  "slots": [
+    {
+      "position": 1,
+      "logicalId": "request-01",
+      "attempts": [
+        {
+          "action": "delay-1500",
+          "attemptIndex": 0
+        },
+        {
+          "action": "http-503",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "http-503",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "logicalId": "request-02",
+      "attempts": [
+        {
+          "action": "none",
+          "attemptIndex": 0
+        },
+        {
+          "action": "none",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "delay-1500",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "logicalId": "request-03",
+      "attempts": [
+        {
+          "action": "none",
+          "attemptIndex": 0
+        },
+        {
+          "action": "none",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "none",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "logicalId": "request-04",
+      "attempts": [
+        {
+          "action": "none",
+          "attemptIndex": 0
+        },
+        {
+          "action": "none",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "none",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "logicalId": "request-05",
+      "attempts": [
+        {
+          "action": "none",
+          "attemptIndex": 0
+        },
+        {
+          "action": "none",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "none",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "logicalId": "request-06",
+      "attempts": [
+        {
+          "action": "none",
+          "attemptIndex": 0
+        },
+        {
+          "action": "none",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "none",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "logicalId": "request-07",
+      "attempts": [
+        {
+          "action": "none",
+          "attemptIndex": 0
+        },
+        {
+          "action": "none",
+          "attemptIndex": 1
+        },
+        {
+          "action": "http-503",
+          "attemptIndex": 2
+        },
+        {
+          "action": "none",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "logicalId": "request-08",
+      "attempts": [
+        {
+          "action": "none",
+          "attemptIndex": 0
+        },
+        {
+          "action": "none",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "none",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "logicalId": "request-09",
+      "attempts": [
+        {
+          "action": "none",
+          "attemptIndex": 0
+        },
+        {
+          "action": "none",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "none",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "logicalId": "request-10",
+      "attempts": [
+        {
+          "action": "none",
+          "attemptIndex": 0
+        },
+        {
+          "action": "none",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "http-503",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "logicalId": "request-11",
+      "attempts": [
+        {
+          "action": "none",
+          "attemptIndex": 0
+        },
+        {
+          "action": "none",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "delay-1500",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "logicalId": "request-12",
+      "attempts": [
+        {
+          "action": "http-503",
+          "attemptIndex": 0
+        },
+        {
+          "action": "none",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "none",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "logicalId": "request-13",
+      "attempts": [
+        {
+          "action": "delay-1500",
+          "attemptIndex": 0
+        },
+        {
+          "action": "none",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "none",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "logicalId": "request-14",
+      "attempts": [
+        {
+          "action": "delay-1500",
+          "attemptIndex": 0
+        },
+        {
+          "action": "none",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "none",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "logicalId": "request-15",
+      "attempts": [
+        {
+          "action": "none",
+          "attemptIndex": 0
+        },
+        {
+          "action": "delay-1500",
+          "attemptIndex": 1
+        },
+        {
+          "action": "http-503",
+          "attemptIndex": 2
+        },
+        {
+          "action": "http-503",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "logicalId": "request-16",
+      "attempts": [
+        {
+          "action": "none",
+          "attemptIndex": 0
+        },
+        {
+          "action": "none",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "none",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "logicalId": "request-17",
+      "attempts": [
+        {
+          "action": "none",
+          "attemptIndex": 0
+        },
+        {
+          "action": "delay-1500",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "none",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "logicalId": "request-18",
+      "attempts": [
+        {
+          "action": "http-503",
+          "attemptIndex": 0
+        },
+        {
+          "action": "none",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "delay-1500",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "logicalId": "request-19",
+      "attempts": [
+        {
+          "action": "http-503",
+          "attemptIndex": 0
+        },
+        {
+          "action": "none",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "none",
+          "attemptIndex": 3
+        }
+      ]
+    },
+    {
+      "position": 20,
+      "logicalId": "request-20",
+      "attempts": [
+        {
+          "action": "none",
+          "attemptIndex": 0
+        },
+        {
+          "action": "http-503",
+          "attemptIndex": 1
+        },
+        {
+          "action": "none",
+          "attemptIndex": 2
+        },
+        {
+          "action": "delay-1500",
+          "attemptIndex": 3
+        }
+      ]
+    }
+  ]
+}

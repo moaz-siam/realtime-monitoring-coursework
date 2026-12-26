@@ -1,0 +1,105 @@
+{
+  "scope": "independent clean-folder validation of revised UI",
+  "alternatePorts": [
+    4470,
+    4471,
+    4472,
+    4473,
+    5788,
+    15788
+  ],
+  "commands": [
+    {
+      "command": "npm ci --offline --no-audit --no-fund",
+      "exit": 0,
+      "tail": [
+        "npm warn deprecated @types/amqplib@2.2.1: This is a stub types definition. amqplib provides its own type definitions, so you do not need this installed.",
+        "",
+        "added 141 packages in 1s"
+      ]
+    },
+    {
+      "command": "npm run typecheck",
+      "exit": 0,
+      "tail": [
+        "",
+        "> typecheck",
+        "> tsc --noEmit -p tsconfig.backend.json && tsc -p tsconfig.frontend.json",
+        ""
+      ]
+    },
+    {
+      "command": "npm run build",
+      "exit": 0,
+      "tail": [
+        "dist/alerts/assets/entry-DM01tUQ1.js                                                                                                            1.53 kB \u2502 gzip:  0.81 kB",
+        "dist/alerts/assets/_virtual_mf___mfe_internal__alerts__mf_owner__8804586497251__prebuild__react__prebuild__-ByGqJieu.js                         1.72 kB \u2502 gzip:  0.72 kB",
+        "dist/alerts/assets/vite-preload-helper-DLhS5etX.js                                                                                              1.73 kB \u2502 gzip:  0.91 kB",
+        "dist/alerts/assets/_virtual_mf-localSharedImportMap___mfe_internal__alerts__mf_owner__4-DalxS6ZH.js                                             3.55 kB \u2502 gzip:  1.24 kB",
+        "dist/alerts/assets/_virtual_mf___mfe_internal__alerts__mf_owner__8804586497251__prebuild__react_mf_2_dom__prebuild__-gv-iJZkb.js                4.54 kB \u2502 gzip:  1.58 kB",
+        "dist/alerts/assets/hostInit-CKPzjgkn.js                                                                                                         5.45 kB \u2502 gzip:  2.31 kB",
+        "dist/alerts/assets/_virtual_mf___mfe_internal__alerts__mf_owner__8804586497251__loadShare__shared-DGeiqT65.js                                   5.51 kB \u2502 gzip:  1.91 kB",
+        "dist/alerts/assets/react-bDgq_4lq.js                                                                                                            7.85 kB \u2502 gzip:  2.99 kB",
+        "dist/alerts/remoteEntry.js                                                                                                                     22.47 kB \u2502 gzip:  7.51 kB",
+        "dist/alerts/assets/utils-S_5_D-ls.js                                                                                                           66.95 kB \u2502 gzip: 19.67 kB",
+        "",
+        "\u2713 built in 105ms"
+      ]
+    },
+    {
+      "command": "npm test",
+      "exit": 0,
+      "tail": [
+        "\u2714 expired cursor produces explicit reset and snapshot stays bounded (2.128668ms)",
+        "\u2714 protected retry uses fresh controllers and handles actual timeout signal before recovery (1351.668062ms)",
+        "\u2714 exhaustion uses the same cached bytes; permanent errors do not retry (705.499554ms)",
+        "\u2714 chart loader is single-flight and uses pinned fallback after CDN failure (1.635646ms)",
+        "\u2139 tests 6",
+        "\u2139 suites 0",
+        "\u2139 pass 6",
+        "\u2139 fail 0",
+        "\u2139 cancelled 0",
+        "\u2139 skipped 0",
+        "\u2139 todo 0",
+        "\u2139 duration_ms 2116.384091"
+      ]
+    },
+    {
+      "command": "npm run smoke",
+      "exit": 0,
+      "tail": [
+        "",
+        "> smoke",
+        "> node scripts/smoke.mjs",
+        "",
+        "relay-smoke-1798273605040-03150a66",
+        "{\"runId\":\"relay-smoke-1798273605040-03150a66\",\"status\":\"complete\",\"checks\":[\"simultaneous\",\"acknowledged\",\"transports\",\"analyticsRecovery\",\"reconciliation\",\"snapshots\",\"fallback\",\"redeployment\",\"remoteIsolation\"]}"
+      ]
+    }
+  ],
+  "browserProof": {
+    "runId": "relay-smoke-1798273605040-03150a66",
+    "status": "complete",
+    "checks": [
+      "simultaneous",
+      "acknowledged",
+      "transports",
+      "analyticsRecovery",
+      "reconciliation",
+      "snapshots",
+      "fallback",
+      "redeployment",
+      "remoteIsolation"
+    ],
+    "reconciliation": {
+      "confirmed": 320,
+      "analytics": 320,
+      "alerts": 320,
+      "gateway": 320,
+      "reached": 320,
+      "committed": 320,
+      "observedDuplicateFrames": 0
+    },
+    "failure": null
+  }
+}

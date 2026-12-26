@@ -1,0 +1,41 @@
+{
+  "exchange": "l07-20261224154436-0d153263-01.events",
+  "exType": "fanout",
+  "durable": true,
+  "expectedBindings": [
+    "l07-20261224154436-0d153263-01.analytics",
+    "l07-20261224154436-0d153263-01.alerts"
+  ],
+  "observedBindings": [
+    {
+      "source": "l07-20261224154436-0d153263-01.events",
+      "destination": "l07-20261224154436-0d153263-01.alerts",
+      "routingKey": ""
+    },
+    {
+      "source": "l07-20261224154436-0d153263-01.events",
+      "destination": "l07-20261224154436-0d153263-01.analytics",
+      "routingKey": ""
+    }
+  ],
+  "queues": [
+    {
+      "name": "l07-20261224154436-0d153263-01.analytics",
+      "durable": true,
+      "type": "classic"
+    },
+    {
+      "name": "l07-20261224154436-0d153263-01.alerts",
+      "durable": true,
+      "type": "classic"
+    },
+    {
+      "name": "l07-20261224154436-0d153263-01.results",
+      "durable": true,
+      "type": "classic"
+    }
+  ],
+  "prefetch": 16,
+  "manualAck": true,
+  "checkedEpochMs": 1798127083118
+}

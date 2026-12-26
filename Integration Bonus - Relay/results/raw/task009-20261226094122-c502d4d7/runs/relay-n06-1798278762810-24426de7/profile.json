@@ -1,0 +1,152 @@
+{
+  "id": "N06",
+  "rate": 5,
+  "kind": "nominal",
+  "repetition": 2,
+  "runId": "relay-n06-1798278762810-24426de7",
+  "campaign": "task009-20261226094122-c502d4d7",
+  "manifestSha256": "a2e0b5086705d568a7948c3174f31ccf67f0007465428078a20388b0ab10515c",
+  "sourceSha256": "a69aef0f8c30801b58451a76f0562142da328e0cbde5fc2fb76fd93258abfea5",
+  "buildSha256": "6fa000e6190758075ae4a8e8907016bf469d4ce1b1584d52db6510c1ece342c3",
+  "assetMode": "CDN",
+  "offeredRate": 5,
+  "warmSeconds": 5,
+  "windowSeconds": 60,
+  "drainSeconds": 10,
+  "transport": "ws",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "status": "complete",
+  "phases": {
+    "producer-requested": 1798278767723,
+    "producer-exited": 1798278833031,
+    "drain-start": 1798278833218,
+    "drain-end": 1798278843218
+  },
+  "startedAt": "2026-12-26T09:52:47.136Z",
+  "chrome": "159.0.8154.58",
+  "observedAssetMode": "CDN",
+  "chartAsset": {
+    "url": "https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js",
+    "status": 200,
+    "protocol": "h2",
+    "headers": {
+      "cache-control": "public, max-age=31536000, s-maxage=31536000, immutable",
+      "age": "3351566",
+      "x-cache": "HIT",
+      "cf-cache-status": "HIT",
+      "content-encoding": "br",
+      "content-type": "application/javascript; charset=utf-8"
+    },
+    "decodedBytes": 208522,
+    "sha256": "48444a82d4edcb5bec0f1965faacdde18d9c17db3063d042abada2f705c9f54a"
+  },
+  "modules": {
+    "analytics": "1.0.0",
+    "monitoring": "1.0.0",
+    "alerts": "1.0.0"
+  },
+  "idle": {
+    "streamId": "relay-n06-1798278762810-24426de7",
+    "cursor": 0,
+    "epochMs": 1798278767714,
+    "pendingJoins": 0,
+    "clients": {
+      "ws": 1,
+      "sse": 0
+    },
+    "broker": "connected",
+    "queues": {
+      "analytics": {
+        "ready": 0,
+        "consumers": 1
+      },
+      "alerts": {
+        "ready": 0,
+        "consumers": 1
+      },
+      "results": {
+        "ready": 0,
+        "consumers": 1
+      }
+    },
+    "roles": {
+      "gateway": "running",
+      "analytics": "running",
+      "alerts": "running",
+      "remote-monitoring": "running",
+      "remote-analytics": "running",
+      "remote-alerts": "running"
+    },
+    "acknowledged": []
+  },
+  "windowStartEpochMs": 1798278773218,
+  "windowEndEpochMs": 1798278833218,
+  "drainCutoffEpochMs": 1798278843218,
+  "analyticsOriginalPid": 294549,
+  "final": {
+    "streamId": "relay-n06-1798278762810-24426de7",
+    "cursor": 325,
+    "epochMs": 1798278843230,
+    "pendingJoins": 0,
+    "clients": {
+      "ws": 1,
+      "sse": 0
+    },
+    "broker": "connected",
+    "queues": {
+      "analytics": {
+        "ready": 0,
+        "consumers": 1
+      },
+      "alerts": {
+        "ready": 0,
+        "consumers": 1
+      },
+      "results": {
+        "ready": 0,
+        "consumers": 1
+      }
+    },
+    "roles": {
+      "gateway": "running",
+      "analytics": "running",
+      "alerts": "running",
+      "remote-monitoring": "running",
+      "remote-analytics": "running",
+      "remote-alerts": "running",
+      "producer": "stopped"
+    },
+    "acknowledged": []
+  },
+  "finalBroker": {
+    "beforeEpochMs": 1798278843231,
+    "epochMs": 1798278843236,
+    "queues": {
+      "analytics": {
+        "ready": 0,
+        "unacked": 0,
+        "consumers": 1
+      },
+      "alerts": {
+        "ready": 0,
+        "unacked": 0,
+        "consumers": 1
+      },
+      "results": {
+        "ready": 0,
+        "unacked": 0,
+        "consumers": 1
+      }
+    }
+  },
+  "chart": {
+    "version": "4.5.1",
+    "points": 15,
+    "domCursor": 325,
+    "horizontalOverflow": false
+  },
+  "finishedAt": "2026-12-26T09:54:04.011Z"
+}

@@ -1,0 +1,317 @@
+{
+  "id": "task009-20261226094122-c502d4d7",
+  "version": "TASK-009-v1.0",
+  "startedAt": "2026-12-26T09:41:22.300Z",
+  "sourceSha256": "a69aef0f8c30801b58451a76f0562142da328e0cbde5fc2fb76fd93258abfea5",
+  "buildSha256": "6fa000e6190758075ae4a8e8907016bf469d4ce1b1584d52db6510c1ece342c3",
+  "files": {
+    "source": {
+      ".gitignore": "fe56da5f27d174b011ca65d2c1c9be83ca19ce1428e1594f8ed3ca037e8814ed",
+      "apps/alerts/View.tsx": "5749b4ed25ecdbfbfe7927b797018072062d359b41d037c8b6caa34ae04f35a0",
+      "apps/alerts/entry.ts": "9d23a84808e4a50e0164fec10c7359e14f8e5b9849d8fff40a4e001672953614",
+      "apps/analytics/View.tsx": "4792bcf0e25898be0056a76f894a236d764e9f041dab4e2d459c0943a1f5411e",
+      "apps/analytics/entry.ts": "9d23a84808e4a50e0164fec10c7359e14f8e5b9849d8fff40a4e001672953614",
+      "apps/monitoring/View.tsx": "38706ef4b663bf920708630591a726570b9475bb884a0825d01d47347d1d5cdd",
+      "apps/monitoring/entry.ts": "9d23a84808e4a50e0164fec10c7359e14f8e5b9849d8fff40a4e001672953614",
+      "apps/shell/index.html": "2743047934a23dd4ee421c6d82fe5f6784fc1f48c942d4ff03572c9ca8a5c3e3",
+      "apps/shell/main.tsx": "7fdcddc374d7129e5e461995c3c09bf6c51d5d5048f7e9e9d9a45d4c62baa9f8",
+      "apps/shell/public/vendor/LICENSE-Chart.js.md": "41a84aa2caba645f966a18d9c2056b73e6d3a81d80bc0046bc0011a2634d4cce",
+      "apps/shell/public/vendor/LICENSE-kurkle-color.md": "2859c50313bad2ba77b081410c477beaf92b60ca13a77a248d89859a6dd6ac81",
+      "apps/shell/public/vendor/chart.umd.min.js": "48444a82d4edcb5bec0f1965faacdde18d9c17db3063d042abada2f705c9f54a",
+      "apps/shell/style.css": "f4e451483ec32ccf8c99617514b02615cd92a06a548d0e0c05356f9ac8fbfca8",
+      "backend/broker.ts": "277b715fa7d13e645e9cd75f148502abadd7c41066e857f2f499cf66215f3cd0",
+      "backend/gateway.ts": "f278dae91eff691a971f56f15d40fc9c6e1e745fe1871b1bf59a7409e4483a1e",
+      "backend/main.ts": "9b887a3614f8fb0d429425cbf51c5aafd88de15db78875d020151c9f6469d83d",
+      "backend/read-model.ts": "42dfaa02bb4d88d14f67532eeace1a91079f6c77fda95397db59a27a5023c46d",
+      "backend/workers.ts": "db5369b25966be5db8d8e1a7e5bbc1d90bf51d3b8a164129303a97410fba2308",
+      "compose.yaml": "ec275dd35ebcb8bb4cd16358b84ad8020d5c27da30e1ac4b1bf142ac587da70d",
+      "contracts/events.ts": "b46093c83d7db7ddfcad9a7547d9930326b417b3bf8b98fe445da05e4b63b636",
+      "contracts/relay.ts": "e4bc6af0ffdf856250aa021ac3cef2d7a3830f953b91e83c28d3d65244f28980",
+      "package-lock.json": "8a441a86c69c3fab5cd3db638d29d33ea6639e1539519f9902b8bacb80e9d159",
+      "package.json": "9a140a4294369435dbbbfb91b09c77a4e473ed157636887e9d68911612762028",
+      "scripts/browser.mjs": "010d0145303471a78af769f470abd93728d3503f63475c2f75d01113671cb33c",
+      "scripts/build.mjs": "24599093ecd81ca499edba77be3831932d4f4a007c1727a7106ece7260e52356",
+      "scripts/config.mjs": "36ced17e6a34b52303747d4541eecbe4b9c27075e9b65e2b4562a25f70f09c6c",
+      "scripts/evaluate.mjs": "22505e299767d9879f205a5831ea1cbe97d8f64420af4cc81e6eb61015263f64",
+      "scripts/launch.mjs": "f810fee4a7ddfde8b3e4b1e391bfa23856b2becfd1109b6cfe2af550df8e7b52",
+      "scripts/runtime.mjs": "5e1ca2f6e4e26f389923856c7e17f61daa5336f44ffd04cf27f8d61d0168916f",
+      "scripts/serve.mjs": "1e40b8597e7bf2bdf71f96deec24b6975fd935cbedfe9c00888e3dc7d4769771",
+      "scripts/smoke.mjs": "6ce0b1e2223aa64412e45d00680d3d0ab431603fa1dff3cfb59e22a5b9d38d71",
+      "scripts/status.mjs": "f4c98a908be4984f3d5f176b3aa129ed3aafe8df06e0caa9ea6fcf5cf7f060fa",
+      "scripts/summarize-evaluation.mjs": "3d87f161a2952b2812cab36147715de7a1738ba335e52a813bc7ee9f1654e1fe",
+      "scripts/summarize-smoke.mjs": "29bd69e56bdd882cabd27a1d60d1ae5a3329af6d702ebc74e6fd4882f68f2f04",
+      "scripts/task009-campaign.mjs": "c34066008b263319eb174badffbbd5705633b97d092f78c1a1bc449901f92cb6",
+      "scripts/task009-matrix.mjs": "b9725b35af694e85069df6e8925674124255bf94194167f7812e3ca314c9cf0e",
+      "scripts/task009-run.mjs": "993a9a11fffeaf3f522e741d8e32ccc0f48de42f1db4495376d4bd47a46dec3b",
+      "shared/chart.ts": "2b2c61082130b19cc4dd654d1804ef2628351cf036afc281af17e937f143f47c",
+      "shared/contract.ts": "bef4dc7244607e0b5d37a6e2059c3c788447d8e8342ced98f5783ac15652941d",
+      "shared/globals.d.ts": "b253c8ca943a3c50944a7387d6bb0a1158ea2542ae14b69a6d788d3a53af1760",
+      "shared/snapshot-client.ts": "d75e8fc1694a773d5e787d07902a5d7f5689269e7c6f1d241f32bb7a0e1e70b1",
+      "shared/stream.ts": "556118b890b73247bd853c2fde632ab0fce072ccb38b2c0233a882cd7728980b",
+      "tests/contracts.test.mjs": "88cb9ddb3eb3bdc9661aeacd94d5a856e4713e7a2a7aa632c8f42c32d530a0e8",
+      "tsconfig.backend.json": "3243a7cf38be2a52be4056b288cd9f2f347f7d1af86739793bb3bc4134296365",
+      "tsconfig.frontend.json": "99a23cc3730e6ad483fed2bf544d5cb17767b72667dbb719e6763d99dfa1fe70"
+    },
+    "lockfile": "8a441a86c69c3fab5cd3db638d29d33ea6639e1539519f9902b8bacb80e9d159",
+    "build": {
+      "backend": {
+        "broker.js": "44f843eab070fabe113905c3ef99bf6cce33626d5bb4b5ec8c1ebff291962cd9",
+        "gateway.js": "b28d7bfa4ca97f756bcdd8e7a1c5d21c28d29796f17187c795eacbb29d7afcf4",
+        "main.js": "f6bd9d6e36e9786d7bd3256e44dc7ffe42f47d044e13e308d42f301f444e9662",
+        "read-model.js": "23b0d55d96dfc27bb1a3e4f307284ba683798b43261e9c31de7826a2865d9e5c",
+        "workers.js": "4a029a7db1b5831a8c9117f1f4df769328f49ac960baf06fac0625ff1de1e631"
+      },
+      "contracts": {
+        "events.js": "c65665411465a4fc797db7874ae3955c76cef9472aef015b00208390e0106079",
+        "relay.js": "8ba7fe4d587d0b76a71e71f2d569f1bb7c346053948a4317ddd51dec67074df1"
+      },
+      "shared": {
+        "chart.js": "f366bf1cb1bca2cd2a19e84fba291e2a744d4da956f1f9be4bd1239d8793c20f",
+        "snapshot-client.js": "b2f3661faa3435cdc770700e902aa3ed446dd2525d607ccaaa7af43f8e0ac18a"
+      },
+      "shell": {
+        "assets/_virtual_mf-localSharedImportMap___mfe_internal__dashboard_shell__mf_owner__1-OiGTGQqB.js": "eec4720abf9a180c445410887dcf6eab48b80b920f6baf2abb1020931215f7f4",
+        "assets/_virtual_mf___mfe_internal__dashboard_shell__loadRemote__alerts_mf_1_panel__mf_owner__1__loadRemote__-FohYSqr7.js": "612ec81b68a580c00bbc87f7ff77286974d6dcbfffe99f9be685ab9b34250d33",
+        "assets/_virtual_mf___mfe_internal__dashboard_shell__loadRemote__analytics_mf_1_panel__mf_owner__1__loadRemote__-zCQgyBtI.js": "74dcea0ce43f3e46be610f28c19139b0267e56333db0b34d2640e8b4c9af8dfe",
+        "assets/_virtual_mf___mfe_internal__dashboard_shell__loadRemote__monitoring_mf_1_panel__mf_owner__1__loadRemote__-UF_RD2DE.js": "f62127446e496706fea91e5b16c27c109627e2238cd76a7eab848358c29274a0",
+        "assets/_virtual_mf___mfe_internal__dashboard_shell__mf_owner__150468661499412__loadShare__react__loadShare__.js-CJpsY8ca.js": "b591f0eab00da4c82b480b31a5ab551a3d1b3cd0c8f0c6a268ff2995e182d3b2",
+        "assets/_virtual_mf___mfe_internal__dashboard_shell__mf_owner__150468661499412__loadShare__react_mf_1_jsx_mf_2_runtime__loadShare__.js-BDS7ilGq.js": "10e24b02550965db6a7942c9d3fa6e5603dd640841c4da67ba0921fada246275",
+        "assets/_virtual_mf___mfe_internal__dashboard_shell__mf_owner__150468661499412__loadShare__react_mf_2_dom_mf_1_client__loadShare__.js-DCg3F__3.js": "5bb6c9030474b64178dbd5a4affeb5a5964c2e3cbc13455b248673285fea3cc7",
+        "assets/_virtual_mf___mfe_internal__dashboard_shell__mf_owner__150468661499412__prebuild__react_mf_2_dom__prebuild__-BpfR_Ejj.js": "2fdfc3d04ccf278474d58e4a47438be419da90f6f1e3ea92247cfddbb0ea0bfd",
+        "assets/dist-XSi3CWtR.js": "fd7f251c27d295836e8a9a0c777567087debd975c703d3998e7cc9b3957b6df5",
+        "assets/helpers-Dcfuljrx.js": "c615c57fefa4b5e63c7d96a6b55cb86789d3d97bdf119e61b834ecd8b24e61e5",
+        "assets/hostInit-c-mjfhfJ.js": "9faf1d10aa056803b8d765321cc2106581c93f66ee1f594d48e2cd52b719e84a",
+        "assets/index-SYJpvyky.js": "6a5609d82b25eae09c9e84cd193e9f46801591ca7b581e96bcbbee8996e6cb24",
+        "assets/index-v9jb90Vn.css": "dd52d141f815517ba7734f6679520cb09772a07ec1423f094ec21b0a0833b4d9",
+        "assets/mf-entry-bootstrap-0-c9dcd141.js": "c9dcd1418bc4f2682694010dbc0da1f6c0b9e720c9100701bf66215981716e5d",
+        "assets/pendingShares-DLCbi774.js": "39ffebf33099d6f0f427abbe3efc7730260539ae19a50487e073bc54dcfa5a41",
+        "assets/rolldown-runtime-3_BB9ymo.js": "190ba5ac649bd60a2f00aa4adc417061fc66ead0d9aad88807012748756475c9",
+        "assets/utils-S_5_D-ls.js": "0caecc2c141882d69b1141fc4b98c7c2c3e7906f970af1679df4b3459b0de91e",
+        "assets/vite-preload-helper-CcJL2XWe.js": "8a4e116358b426c4563d1a83fa507888aef4d8cc3c011f67bbb65dddc1ed8502",
+        "index.html": "83ca9da7f3dd01f6aad15074a26dda2897e4ee074d02f719fb98e752825c872f",
+        "remoteEntry-DrPupCQd.js": "e8c3dbe9c85b3a804ea3469a62c006a71ea8e0d45680cd5485adce7c6c8aca6a",
+        "vendor/LICENSE-Chart.js.md": "41a84aa2caba645f966a18d9c2056b73e6d3a81d80bc0046bc0011a2634d4cce",
+        "vendor/LICENSE-kurkle-color.md": "2859c50313bad2ba77b081410c477beaf92b60ca13a77a248d89859a6dd6ac81",
+        "vendor/chart.umd.min.js": "48444a82d4edcb5bec0f1965faacdde18d9c17db3063d042abada2f705c9f54a"
+      },
+      "monitoring": {
+        "assets/_virtual_mf-localSharedImportMap___mfe_internal__monitoring__mf_owner__2-OXPgj7jX.js": "825a2e10594c668b77c8b1de9bc3bb79ecc271cf9c8fd548e89a30d71679724c",
+        "assets/_virtual_mf___mfe_internal__monitoring__mf_owner__170516755383756__loadShare__shared-D2KIIUAP.js": "a017b45097661409581b004d3d054bd2b6367e7c7897766a31b88f83216ebb06",
+        "assets/_virtual_mf___mfe_internal__monitoring__mf_owner__170516755383756__prebuild__react__prebuild__-ByGqJieu.js": "0a9631fd55aefa3c58ab4525ca473609fd2bd4b6109f6be850acafe5854a740e",
+        "assets/_virtual_mf___mfe_internal__monitoring__mf_owner__170516755383756__prebuild__react_mf_1_jsx_mf_2_runtime__prebuild__-BIX_nvr4.js": "3626263ab60a296d13b43ad7e7fe8245cc00e9e45b681cce472693342c9a293f",
+        "assets/_virtual_mf___mfe_internal__monitoring__mf_owner__170516755383756__prebuild__react_mf_2_dom__prebuild__-gv-iJZkb.js": "67ae5fec45d16d623b1f956f4c7f242b4b6f0cf9b225857fccff00c68dfc2f0c",
+        "assets/dist-XSi3CWtR.js": "fd7f251c27d295836e8a9a0c777567087debd975c703d3998e7cc9b3957b6df5",
+        "assets/entry-ChgSLkPi.js": "e7206e247eacff9be97953ef8e870d47d0524e7c2dc147d8fd5d580d225ec5a2",
+        "assets/helpers-Dcfuljrx.js": "c615c57fefa4b5e63c7d96a6b55cb86789d3d97bdf119e61b834ecd8b24e61e5",
+        "assets/hostInit-BMqEExLO.js": "b88ee85c807dae86c289d6febb781266bd5b4d7dcf86ccdf85133bb15934ae1a",
+        "assets/pendingShares-Ca5ol21C.js": "a20630877a55eb261ad280b5d29b22ccb1a30dcf95112b3bd3c0f71d896cedca",
+        "assets/react-bDgq_4lq.js": "ff7dfe16d392245814db4701af16ddefd8540b341f823b91bb26e7f6a16d7d92",
+        "assets/rolldown-runtime-Dl_DZoUm.js": "7a1c0346b11423c38dcbc809c9d58e8fe4ec9729b5485a68ba43b83bcbff0a89",
+        "assets/utils-S_5_D-ls.js": "0caecc2c141882d69b1141fc4b98c7c2c3e7906f970af1679df4b3459b0de91e",
+        "assets/vite-preload-helper-CmF7Z8lR.js": "9b816023330b61b7452d25d7a40a8a8fb853ca176d99efba7185f5150d510579",
+        "remoteEntry.js": "a99452135551fef9ed2435e4250c401d7fd93ff9cc88e6bed62a73b8e0228a01"
+      },
+      "analytics": {
+        "assets/_virtual_mf-localSharedImportMap___mfe_internal__analytics__mf_owner__3-Buk_UK3i.js": "8753974edb257952a40474b85a358e4624bc1bf20f24178a7385e93b9077e0d1",
+        "assets/_virtual_mf___mfe_internal__analytics__mf_owner__138262772393345__loadShare__shared-DzsqGJG2.js": "f7b10182afbcd1271f09f9b679f54be79155edf55c8a6e68554ca476dae038ae",
+        "assets/_virtual_mf___mfe_internal__analytics__mf_owner__138262772393345__prebuild__react__prebuild__-ByGqJieu.js": "0a9631fd55aefa3c58ab4525ca473609fd2bd4b6109f6be850acafe5854a740e",
+        "assets/_virtual_mf___mfe_internal__analytics__mf_owner__138262772393345__prebuild__react_mf_1_jsx_mf_2_runtime__prebuild__-BIX_nvr4.js": "3626263ab60a296d13b43ad7e7fe8245cc00e9e45b681cce472693342c9a293f",
+        "assets/_virtual_mf___mfe_internal__analytics__mf_owner__138262772393345__prebuild__react_mf_2_dom__prebuild__-gv-iJZkb.js": "67ae5fec45d16d623b1f956f4c7f242b4b6f0cf9b225857fccff00c68dfc2f0c",
+        "assets/dist-XSi3CWtR.js": "fd7f251c27d295836e8a9a0c777567087debd975c703d3998e7cc9b3957b6df5",
+        "assets/entry-eV09aGTr.js": "fed3f8e379e93b95db6539328c753380c14e193fb6b4801bed2fb0690cc9f3d8",
+        "assets/helpers-Dcfuljrx.js": "c615c57fefa4b5e63c7d96a6b55cb86789d3d97bdf119e61b834ecd8b24e61e5",
+        "assets/hostInit-BtqbdwuC.js": "ee6fb9fada8b4c7e38d558c03a7f5da92a58fa33336daaace57bb1b510d69844",
+        "assets/pendingShares-Byb_0zqn.js": "f76450b332c70032747517ce1a34354dcc12f44107f608ed5f969a0cfd30ab1a",
+        "assets/react-bDgq_4lq.js": "ff7dfe16d392245814db4701af16ddefd8540b341f823b91bb26e7f6a16d7d92",
+        "assets/rolldown-runtime-Dl_DZoUm.js": "7a1c0346b11423c38dcbc809c9d58e8fe4ec9729b5485a68ba43b83bcbff0a89",
+        "assets/utils-S_5_D-ls.js": "0caecc2c141882d69b1141fc4b98c7c2c3e7906f970af1679df4b3459b0de91e",
+        "assets/vite-preload-helper-Vuyzxx7U.js": "1156a06167a43afcdbe6322579c7b4de601aad300c1934d3200c2c2893dae72f",
+        "remoteEntry.js": "3e70931d3ade78f8f7dfebce5e74e1ba57a6f397df98ea166dc16e800baf9061"
+      },
+      "alerts": {
+        "assets/_virtual_mf-localSharedImportMap___mfe_internal__alerts__mf_owner__4-B96sZoTY.js": "92bc08c7060548f0ce6fc7d175ea28cc346053e5529a7ea21fded7aef6b25240",
+        "assets/_virtual_mf___mfe_internal__alerts__mf_owner__187141533120739__loadShare__shared-C50ToEhX.js": "36f283370bd0e5c77f4c1c5afd0cb46963e483481bfbc6d38bde39a8cee219f3",
+        "assets/_virtual_mf___mfe_internal__alerts__mf_owner__187141533120739__prebuild__react__prebuild__-ByGqJieu.js": "0a9631fd55aefa3c58ab4525ca473609fd2bd4b6109f6be850acafe5854a740e",
+        "assets/_virtual_mf___mfe_internal__alerts__mf_owner__187141533120739__prebuild__react_mf_1_jsx_mf_2_runtime__prebuild__-BIX_nvr4.js": "3626263ab60a296d13b43ad7e7fe8245cc00e9e45b681cce472693342c9a293f",
+        "assets/_virtual_mf___mfe_internal__alerts__mf_owner__187141533120739__prebuild__react_mf_2_dom__prebuild__-gv-iJZkb.js": "67ae5fec45d16d623b1f956f4c7f242b4b6f0cf9b225857fccff00c68dfc2f0c",
+        "assets/dist-XSi3CWtR.js": "fd7f251c27d295836e8a9a0c777567087debd975c703d3998e7cc9b3957b6df5",
+        "assets/entry-BFu-TpGz.js": "2baf1224de8ff1e239edb9198fd77250840ef95d4b71c0e618493f8928200ca0",
+        "assets/helpers-Dcfuljrx.js": "c615c57fefa4b5e63c7d96a6b55cb86789d3d97bdf119e61b834ecd8b24e61e5",
+        "assets/hostInit-BvFC4hWI.js": "bea6d37bc48c571f7f9a8368e193a564cb01123d306e9c25b220f59dcee3d523",
+        "assets/pendingShares-DrS8EU2w.js": "e7bc963db6ce15b06acbda47dd0fa96fa582afae46c916ef4f86f3992be61b52",
+        "assets/react-bDgq_4lq.js": "ff7dfe16d392245814db4701af16ddefd8540b341f823b91bb26e7f6a16d7d92",
+        "assets/rolldown-runtime-Dl_DZoUm.js": "7a1c0346b11423c38dcbc809c9d58e8fe4ec9729b5485a68ba43b83bcbff0a89",
+        "assets/utils-S_5_D-ls.js": "0caecc2c141882d69b1141fc4b98c7c2c3e7906f970af1679df4b3459b0de91e",
+        "assets/vite-preload-helper-B4Bh4j77.js": "ebddb3e5a94e258d35a3778d781dc4675fbc3cf0ab64d32e977ca4361fa9a33c",
+        "remoteEntry.js": "f509f70f9aaff10f0929a05c993db7e1b6d49b793afb635e7bc01bff6847ad81"
+      }
+    }
+  },
+  "software": {
+    "@nestjs/core": "12.7.6",
+    "react": "19.3.1",
+    "vite": "8.4.6",
+    "typescript": "5.9.3",
+    "playwright": "1.66.1",
+    "@module-federation/vite": "1.26.2",
+    "amqplib": "2.4.4",
+    "ws": "8.23.4",
+    "node": "v24.15.0",
+    "npm": "11.12.1",
+    "chrome": "Google Chrome 159.0.8154.58",
+    "docker": "29.10.1",
+    "compose": "5.8.1",
+    "rabbitImage": "[\"rabbitmq@sha256:6d46b6db6905068152b2930d3301ec7a8ab5ed4b287e2c8f57f23c86a338cd5a\"]"
+  },
+  "host": {
+    "os": "PRETTY_NAME=\"Fedora Linux 44 (Workstation Edition)\"",
+    "kernel": "7.3.8-200.fc44.x86_64",
+    "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+    "logicalCpus": 8,
+    "totalMemoryBytes": 24850563072,
+    "freeMemoryBytes": 7280312320,
+    "disk": "Filesystem     1024-blocks      Used Available Capacity Mounted on\n/dev/nvme0n1p8   181451776 156004216  20583096      89% /home",
+    "dockerContext": "default",
+    "runningLocalContainerCount": 9,
+    "gitRevision": null,
+    "gitState": "## No commits yet on master\n?? ../../.gitignore\n?? ../../README.md\n?? ../../docs/\n?? ../\n?? ../../labs/"
+  },
+  "configuration": {
+    "seed": 202609,
+    "client": "client-1",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "browser": "Google Chrome channel, headless, one foreground page, no CPU/network throttling",
+    "transport": "native WebSocket",
+    "httpCache": "Chrome CDP cache disabled; new context and broker project per run",
+    "warmSeconds": 5,
+    "measurementSeconds": 60,
+    "nominalDrainSeconds": 10,
+    "faultDrainSeconds": 30,
+    "faultStopSecond": 20,
+    "faultRestartSecond": 40,
+    "queueSampleMs": 1000,
+    "cohort": "confirmed IDs whose actual generation and scheduled measured tick are in the scheduled 60 s window",
+    "timing": "Generation epoch to validated browser callback and React main cursor commit; same-host UTC epochs; browser performance.now for receipt-to-commit. Commit may coalesce events.",
+    "bounds": "[scheduled start, scheduled end) receipt window. Latency cohort includes receipts from the window and fixed drain through the marker. Exclude setup, warm-up, invalid records and document outside-window generation, missing IDs and anomalies.",
+    "percentile": "nearest rank ceil(0.95*n), median midpoint, arithmetic mean. Pool individual observations, not per-run percentiles.",
+    "replacements": "Replace only incomplete instrumentation, startup or cleanup attempts before publication. Preserve every raw attempt and link replacement. Retain measured losses and slower runs. Asset mode is frozen after pilot. Never pool mixed build or asset fingerprints.",
+    "safety": "Bounded readiness, 1.5/1.6 s health and broker API checks, 15 s producer overrun guard, capped attempts and rates; stop own processes/Compose resources on failure.",
+    "snapshotCases": [
+      "normal",
+      "timeout-503-fresh",
+      "all-503-cached",
+      "all-503-empty",
+      "refresh-cache",
+      "offline-cached",
+      "online-recovery",
+      "offline-empty",
+      "online-recovery-empty"
+    ]
+  },
+  "pilotMatrix": [
+    {
+      "id": "P01",
+      "rate": 5,
+      "kind": "pilot",
+      "repetition": 1
+    },
+    {
+      "id": "P02",
+      "rate": 10,
+      "kind": "pilot",
+      "repetition": 1
+    },
+    {
+      "id": "P03",
+      "rate": 25,
+      "kind": "pilot",
+      "repetition": 1
+    }
+  ],
+  "matrix": [
+    {
+      "id": "N01",
+      "rate": 5,
+      "kind": "nominal",
+      "repetition": 1
+    },
+    {
+      "id": "N02",
+      "rate": 10,
+      "kind": "nominal",
+      "repetition": 1
+    },
+    {
+      "id": "N03",
+      "rate": 25,
+      "kind": "nominal",
+      "repetition": 1
+    },
+    {
+      "id": "N04",
+      "rate": 10,
+      "kind": "nominal",
+      "repetition": 2
+    },
+    {
+      "id": "N05",
+      "rate": 25,
+      "kind": "nominal",
+      "repetition": 2
+    },
+    {
+      "id": "N06",
+      "rate": 5,
+      "kind": "nominal",
+      "repetition": 2
+    },
+    {
+      "id": "N07",
+      "rate": 25,
+      "kind": "nominal",
+      "repetition": 3
+    },
+    {
+      "id": "N08",
+      "rate": 5,
+      "kind": "nominal",
+      "repetition": 3
+    },
+    {
+      "id": "N09",
+      "rate": 10,
+      "kind": "nominal",
+      "repetition": 3
+    },
+    {
+      "id": "F01",
+      "rate": 10,
+      "kind": "fault",
+      "repetition": 1
+    },
+    {
+      "id": "F02",
+      "rate": 10,
+      "kind": "fault",
+      "repetition": 2
+    }
+  ],
+  "protocolDifferencesFromTask008": [
+    "Three rates (5, 10, 25) with three repetitions each and counterbalanced order.",
+    "One Chrome page at all rates to keep client fan-out fixed.",
+    "Two worker-stop repeats at 10 events/s; prior 20–40 s schedule retained.",
+    "Nominal and recovery warm-up, windows and drain stay at 5 s, 60 s and 10/30 s respectively.",
+    "Added read-only management queue samples and separate case-level browser resilience trials after the pipeline window."
+  ],
+  "commands": [
+    "npm run typecheck",
+    "npm run build",
+    "npm test",
+    "npm run smoke",
+    "node scripts/task009-campaign.mjs pilot",
+    "node scripts/task009-campaign.mjs run task009-20261226094122-c502d4d7 --approved"
+  ]
+}

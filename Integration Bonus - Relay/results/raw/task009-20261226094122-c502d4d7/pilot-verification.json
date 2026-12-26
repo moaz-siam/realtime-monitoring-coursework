@@ -1,0 +1,26 @@
+{
+  "checked": [
+    {
+      "id": "P01",
+      "runId": "relay-p01-1798278082622-48d26dd2",
+      "status": "complete",
+      "cursor": 45,
+      "assetMode": "CDN"
+    },
+    {
+      "id": "P02",
+      "runId": "relay-p02-1798278100580-6d5ad7b9",
+      "status": "complete",
+      "cursor": 90,
+      "assetMode": "CDN"
+    },
+    {
+      "id": "P03",
+      "runId": "relay-p03-1798278119531-824d894b",
+      "status": "complete",
+      "cursor": 225,
+      "assetMode": "CDN"
+    }
+  ],
+  "assetMode": "CDN"
+}

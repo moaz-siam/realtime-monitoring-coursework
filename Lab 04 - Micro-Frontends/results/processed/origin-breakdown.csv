@@ -1,0 +1,6 @@
+app,variant,origin,jsFiles,jsBuiltBytes,meanJsRequests,meanJsTransferBytes
+shell,composed,http://127.0.0.1:4310,18,354169,17,356633
+monitoring,composed,http://127.0.0.1:4311,15,123856,8,103737
+analytics,composed,http://127.0.0.1:4312,15,123792,8,103678
+alerts,composed,http://127.0.0.1:4313,15,123706,8,103610
+monolith,monolith,http://127.0.0.1:4314,1,223052,1,223250

@@ -1,0 +1,20 @@
+id,rate,kind,repetition,entry,runId,status,inclusion,attempt,replaces,reason
+P01,5,pilot,1,P01,relay-p01-1798278082622-48d26dd2,complete,pilot,1,,
+P02,10,pilot,1,P02,relay-p02-1798278100580-6d5ad7b9,complete,pilot,1,,
+P03,25,pilot,1,P03,relay-p03-1798278119531-824d894b,complete,pilot,1,,
+N01,5,nominal,1,N01,relay-n01-1798278147591-e9173fa7,complete,formal,1,,
+N02,10,nominal,1,N02,relay-n02-1798278240089-16026361,incomplete,excluded,1,,"page.evaluate: Target page, context or browser has been closed
+    at clock (/local/operator/Desktop/realtime-monitoring-coursework/integration/source/scripts/task009-run.mjs:127:33)
+    at runProfile (/local/operator/Desktop/realtime-monitoring-coursework/integration/source/scripts/task009-run.mjs:179:11)
+    at async run (/local/operator/Desktop/realtime-monitoring-coursework/integration/source/scripts/task009-campaign.mjs:53:18)
+    at async file:///local/operator/Desktop/realtime-monitoring-coursework/integration/source/scripts/task009-campaign.mjs:119:15"
+N02,10,nominal,1,N02,relay-n02-1798278336395-171e04c5,complete,formal,2,relay-n02-1798278240089-16026361,
+N03,25,nominal,1,N03,relay-n03-1798278436895-5aab1e4f,complete,formal,1,,
+N04,10,nominal,2,N04,relay-n04-1798278550421-94758f46,complete,formal,1,,
+N05,25,nominal,2,N05,relay-n05-1798278662876-213da5fc,complete,formal,1,,
+N06,5,nominal,2,N06,relay-n06-1798278762810-24426de7,complete,formal,1,,
+N07,25,nominal,3,N07,relay-n07-1798278844013-5cd6b8ff,complete,formal,1,,
+N08,5,nominal,3,N08,relay-n08-1798278924805-6089e503,complete,formal,1,,
+N09,10,nominal,3,N09,relay-n09-1798279006389-3b77fab5,complete,formal,1,,
+F01,10,fault,1,F01,relay-f01-1798279089159-152ad961,complete,formal,1,,
+F02,10,fault,2,F02,relay-f02-1798279196294-c5eef4c4,complete,formal,1,,

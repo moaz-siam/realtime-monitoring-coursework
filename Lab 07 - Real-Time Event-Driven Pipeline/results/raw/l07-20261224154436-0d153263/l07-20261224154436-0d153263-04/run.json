@@ -1,0 +1,41 @@
+{
+  "runId": "l07-20261224154436-0d153263-04",
+  "kind": "recovery",
+  "plan": {
+    "seed": 202607,
+    "rate": 10,
+    "intervalMs": 100,
+    "warmupSeconds": 5,
+    "measuredSeconds": 60,
+    "stopSecond": 20,
+    "restartSecond": 40,
+    "drainSeconds": 30,
+    "sampleMs": 1000
+  },
+  "status": "complete",
+  "startedAtUtc": "2026-12-24T15:48:10.567Z",
+  "clock": {
+    "before": {
+      "before": 1798127292379,
+      "browser": 1798127292380,
+      "gateway": 1798127292382,
+      "after": 1798127292383,
+      "valid": true
+    },
+    "after": {
+      "before": 1798127360500,
+      "browser": 1798127360502,
+      "gateway": 1798127360506,
+      "after": 1798127360507,
+      "valid": true
+    }
+  },
+  "schedule": {
+    "warmupStart": 1798127293587,
+    "measuredStart": 1798127298587,
+    "measuredEnd": 1798127358587,
+    "drainLimit": 1798127388587
+  },
+  "received": 650,
+  "finishedAtUtc": "2026-12-24T15:49:20.630Z"
+}

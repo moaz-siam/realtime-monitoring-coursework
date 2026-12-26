@@ -1,0 +1,1 @@
+{"status":"incomplete","stage":"preflight metadata","reason":"amqplib package.json is not a public export; metadata lookup was corrected to read the installed package manifest. No broker or browser was started in this attempt."}

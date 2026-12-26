@@ -1,0 +1,4 @@
+case,freshSuccess,displayOutcome,attempts,retries,actualTimeouts,serverAttempts,snapshotId,snapshotAtEpochMs,fetchedAtEpochMs,elapsedMs,storageBytesUnchanged
+offline-seeded,false,stale,4,3,0,0,lab08-simulated-stream-v1-setup-offline-seed,1798271803621,1798271803645,859.3,true
+online-recovery,true,fresh,1,0,0,1,lab08-simulated-stream-v1-online-recovery,1798271805215,1798271805237,50.6,
+offline-empty,false,unavailable,4,3,0,0,,,,981.6,true

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="382" viewBox="0 0 880 382" role="img" aria-labelledby="title desc">
+  <title id="title">Lab 02 transport comparison</title>
+  <desc id="desc">Pooled event median and 95th percentile latency and downstream application bytes per second from the measured runs.</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #13253b; }
+    .label { font-size: 16px; font-weight: 700; }
+    .note { font-size: 13px; fill: #34495e; }
+  </style>
+  <rect width="880" height="382" fill="#f7f9fc" rx="14"/>
+  <text x="34" y="41" font-size="25" font-weight="700">Live update transport comparison</text>
+  <text x="184" y="96" class="label">Receipt latency (ms)</text>
+  <text x="530" y="96" class="label">Downstream application bytes/s</text>
+  
+      <text x="34" y="138" class="label">REST polling</text>
+      <text x="34" y="159" class="note">n = 180</text>
+      <rect x="184" y="124" width="285.00" height="16" rx="4" fill="#1d5b9e" opacity=".28"/>
+      <rect x="184" y="124" width="190.25" height="16" rx="4" fill="#1d5b9e"/>
+      <text x="184" y="162" class="note">504 ms median · 755 ms p95</text>
+      <rect x="530" y="124" width="273.83" height="16" rx="4" fill="#1d5b9e"/>
+      <text x="530" y="162" class="note">317.1 B/s</text>
+
+      <text x="34" y="215" class="label">SSE</text>
+      <text x="34" y="236" class="note">n = 180</text>
+      <rect x="184" y="201" width="0.38" height="16" rx="4" fill="#13736a" opacity=".28"/>
+      <rect x="184" y="201" width="0.38" height="16" rx="4" fill="#13736a"/>
+      <text x="184" y="239" class="note">1 ms median · 1 ms p95</text>
+      <rect x="530" y="201" width="285.00" height="16" rx="4" fill="#13736a"/>
+      <text x="530" y="239" class="note">330.0 B/s</text>
+
+      <text x="34" y="292" class="label">WebSocket</text>
+      <text x="34" y="313" class="note">n = 180</text>
+      <rect x="184" y="278" width="0.38" height="16" rx="4" fill="#7751a1" opacity=".28"/>
+      <rect x="184" y="278" width="0.00" height="16" rx="4" fill="#7751a1"/>
+      <text x="184" y="316" class="note">0 ms median · 1 ms p95</text>
+      <rect x="530" y="278" width="272.10" height="16" rx="4" fill="#7751a1"/>
+      <text x="530" y="316" class="note">315.1 B/s</text>
+  <text x="34" y="347" class="note">Three 60 s loopback windows per transport. Application bytes include SSE event framing.</text>
+  <text x="34" y="368" class="note">HTTP and TCP headers and WebSocket frame overhead are outside the byte comparison.</text>
+</svg>

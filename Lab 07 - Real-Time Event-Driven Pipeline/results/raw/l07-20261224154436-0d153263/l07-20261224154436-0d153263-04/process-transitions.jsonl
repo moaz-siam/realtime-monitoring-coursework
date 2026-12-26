@@ -1,0 +1,10 @@
+{"consumerId":"gateway","transition":"ready","epochMs":1798127291231,"pid":835068}
+{"consumerId":"analytics","transition":"ready","epochMs":1798127291693,"pid":835076}
+{"consumerId":"alerts","transition":"ready","epochMs":1798127292200,"pid":835111}
+{"consumerId":"producer","transition":"spawned","epochMs":1798127292394,"pid":835165}
+{"consumerId":"analytics","transition":"stop-requested","epochMs":1798127318587,"pid":835076}
+{"consumerId":"analytics","transition":"stopped","epochMs":1798127318610,"pid":835076,"code":0,"signal":null}
+{"consumerId":"analytics","transition":"restart-requested","epochMs":1798127338596}
+{"consumerId":"analytics","transition":"ready","epochMs":1798127339154,"pid":836227}
+{"consumerId":"analytics","transition":"broker-reconnected","epochMs":1798127340477,"pid":836227}
+{"consumerId":"producer","transition":"completed","epochMs":1798127358587,"pid":835165}

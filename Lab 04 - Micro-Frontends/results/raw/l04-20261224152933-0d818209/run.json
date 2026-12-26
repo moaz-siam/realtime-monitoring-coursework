@@ -1,0 +1,65 @@
+{
+  "id": "l04-20261224152933-0d818209",
+  "scenario": "L04-BUILD",
+  "protocolVersion": "1.0",
+  "seed": 202604,
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "startedAtUtc": "2026-12-24T15:29:33.779Z",
+  "status": "complete",
+  "command": "npm run benchmark",
+  "version": {
+    "node": "v24.15.0",
+    "npm": "11.12.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@module-federation/vite": "1.26.2",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "playwright": "1.66.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.6",
+    "chrome": "159.0.8154.58"
+  },
+  "environment": {
+    "os": "\"Fedora Linux 44 (Workstation Edition)\"",
+    "release": "7.3.8-200.fc44.x86_64",
+    "architecture": "x64",
+    "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+    "memoryBytes": 24850571264
+  },
+  "order": [
+    "pair-1-composed",
+    "pair-1-monolith",
+    "pair-2-composed",
+    "pair-2-monolith",
+    "pair-3-composed",
+    "pair-3-monolith",
+    "pair-4-composed",
+    "pair-4-monolith",
+    "pair-5-composed",
+    "pair-5-monolith"
+  ],
+  "ports": {
+    "shell": {
+      "pid": 756937
+    },
+    "monitoring": {
+      "pid": 756949
+    },
+    "analytics": {
+      "pid": 756961
+    },
+    "alerts": {
+      "pid": 756973
+    },
+    "monolith": {
+      "pid": 756985
+    }
+  },
+  "cachePolicy": "fresh contexts, CDP cache disabled, service worker blocked and bypassed",
+  "finishedAtUtc": "2026-12-24T15:29:44.720Z"
+}

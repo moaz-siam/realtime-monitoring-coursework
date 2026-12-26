@@ -1,0 +1,62 @@
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"request","epochMs":1798278086970,"networkId":"222446.4","url":"http://127.0.0.1:4371/remoteEntry.js","method":"GET","wallTime":1798278086.961464}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"request","epochMs":1798278086970,"networkId":"222446.5","url":"http://127.0.0.1:4372/remoteEntry.js","method":"GET","wallTime":1798278086.961536}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"request","epochMs":1798278086970,"networkId":"222446.6","url":"http://127.0.0.1:4373/remoteEntry.js","method":"GET","wallTime":1798278086.961619}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"response","epochMs":1798278087001,"networkId":"222446.4","url":"http://127.0.0.1:4371/remoteEntry.js","status":200,"protocol":"http/1.1","headers":{"cache-control":"no-store","age":null,"x-cache":null,"cf-cache-status":null,"content-encoding":null,"content-type":"text/javascript; charset=utf-8"},"fromDiskCache":false,"fromServiceWorker":false}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"finished","epochMs":1798278087001,"networkId":"222446.4","url":"http://127.0.0.1:4371/remoteEntry.js","encodedDataLength":22755}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"response","epochMs":1798278087001,"networkId":"222446.5","url":"http://127.0.0.1:4372/remoteEntry.js","status":200,"protocol":"http/1.1","headers":{"cache-control":"no-store","age":null,"x-cache":null,"cf-cache-status":null,"content-encoding":null,"content-type":"text/javascript; charset=utf-8"},"fromDiskCache":false,"fromServiceWorker":false}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"finished","epochMs":1798278087001,"networkId":"222446.5","url":"http://127.0.0.1:4372/remoteEntry.js","encodedDataLength":22751}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"response","epochMs":1798278087008,"networkId":"222446.6","url":"http://127.0.0.1:4373/remoteEntry.js","status":200,"protocol":"http/1.1","headers":{"cache-control":"no-store","age":null,"x-cache":null,"cf-cache-status":null,"content-encoding":null,"content-type":"text/javascript; charset=utf-8"},"fromDiskCache":false,"fromServiceWorker":false}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"finished","epochMs":1798278087008,"networkId":"222446.6","url":"http://127.0.0.1:4373/remoteEntry.js","encodedDataLength":22739}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"request","epochMs":1798278087111,"networkId":"222446.55","url":"https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js","method":"GET","wallTime":1798278087.106888}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"request","epochMs":1798278087112,"networkId":"222446.56","url":"http://127.0.0.1:4370/api/snapshot?profile=healthy&attempt=0&requestId=63cc2178-7b9c-40e2-a386-11dc7c1972bb","method":"GET","wallTime":1798278087.107725}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-created","epochMs":1798278087114,"url":"ws://127.0.0.1:4370/api/updates/ws?after=0"}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"response","epochMs":1798278087115,"networkId":"222446.56","url":"http://127.0.0.1:4370/api/snapshot?profile=healthy&attempt=0&requestId=63cc2178-7b9c-40e2-a386-11dc7c1972bb","status":200,"protocol":"http/1.1","headers":{"cache-control":"no-store","age":null,"x-cache":null,"cf-cache-status":null,"content-encoding":null,"content-type":"application/json"},"fromDiskCache":false,"fromServiceWorker":false}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"finished","epochMs":1798278087120,"networkId":"222446.56","url":"http://127.0.0.1:4370/api/snapshot?profile=healthy&attempt=0&requestId=63cc2178-7b9c-40e2-a386-11dc7c1972bb","encodedDataLength":445}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"response","epochMs":1798278087256,"networkId":"222446.55","url":"https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js","status":200,"protocol":"h2","headers":{"cache-control":"public, max-age=31536000, s-maxage=31536000, immutable","age":"3350886","x-cache":"HIT","cf-cache-status":"HIT","content-encoding":"br","content-type":"application/javascript; charset=utf-8"},"fromDiskCache":false,"fromServiceWorker":false}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"finished","epochMs":1798278087257,"networkId":"222446.55","url":"https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js","encodedDataLength":61835}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"chart-body","epochMs":1798278087270,"url":"https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js","status":200,"protocol":"h2","headers":{"cache-control":"public, max-age=31536000, s-maxage=31536000, immutable","age":"3350886","x-cache":"HIT","cf-cache-status":"HIT","content-encoding":"br","content-type":"application/javascript; charset=utf-8"},"decodedBytes":208522,"sha256":"48444a82d4edcb5bec0f1965faacdde18d9c17db3063d042abada2f705c9f54a"}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278087886,"bytes":728}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278088070,"bytes":728}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278088271,"bytes":726}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278088474,"bytes":728}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278088678,"bytes":726}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278088874,"bytes":724}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278089069,"bytes":728}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278089287,"bytes":728}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278089475,"bytes":736}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278089664,"bytes":737}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278089873,"bytes":731}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278090059,"bytes":737}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278090272,"bytes":726}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278090472,"bytes":733}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278090672,"bytes":729}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278090879,"bytes":727}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278091071,"bytes":739}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278091274,"bytes":731}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278091474,"bytes":733}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278091670,"bytes":739}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278091869,"bytes":731}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278092064,"bytes":739}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278092264,"bytes":733}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278092468,"bytes":731}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278092675,"bytes":733}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278092862,"bytes":745}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278093067,"bytes":743}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278093269,"bytes":727}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278093466,"bytes":733}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278093680,"bytes":731}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278093872,"bytes":727}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278094068,"bytes":739}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278094274,"bytes":729}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278094471,"bytes":739}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278094665,"bytes":733}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278094871,"bytes":731}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278095066,"bytes":732}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278095283,"bytes":733}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278095462,"bytes":737}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278095667,"bytes":739}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278095864,"bytes":743}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278096061,"bytes":731}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278096284,"bytes":727}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278096472,"bytes":739}
+{"runId":"relay-p01-1798278082622-48d26dd2","clientId":"client-1","kind":"ws-frame","epochMs":1798278096675,"bytes":731}

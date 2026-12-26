@@ -1,0 +1,17 @@
+{"event":"producer-requested","epochMs":1798279200627,"pid":311696}
+{"event":"analytics-stop-requested","epochMs":1798279226125,"pid":311451}
+{"event":"analytics-absent","epochMs":1798279226149,"exit":{"code":0,"signal":null}}
+{"event":"analytics-restart-requested","epochMs":1798279246125}
+{"event":"analytics-ready","epochMs":1798279246509,"pid":312644}
+{"event":"producer-exited","epochMs":1798279266052}
+{"event":"drain-start","epochMs":1798279266124}
+{"event":"drain-end","epochMs":1798279296124}
+{"event":"snapshot-case-start","epochMs":1798279296308,"caseId":"normal"}
+{"event":"snapshot-case-start","epochMs":1798279296511,"caseId":"timeout-503-fresh"}
+{"event":"snapshot-case-start","epochMs":1798279298028,"caseId":"all-503-cached"}
+{"event":"snapshot-case-start","epochMs":1798279298909,"caseId":"all-503-empty"}
+{"event":"snapshot-case-start","epochMs":1798279299808,"caseId":"refresh-cache"}
+{"event":"snapshot-case-start","epochMs":1798279300020,"caseId":"offline-cached"}
+{"event":"snapshot-case-start","epochMs":1798279300939,"caseId":"online-recovery"}
+{"event":"snapshot-case-start","epochMs":1798279301146,"caseId":"offline-empty"}
+{"event":"snapshot-case-start","epochMs":1798279302040,"caseId":"online-recovery-empty"}

@@ -1,0 +1,41 @@
+{
+  "runId": "l07-20261224154436-0d153263-02",
+  "kind": "base",
+  "plan": {
+    "seed": 202607,
+    "rate": 10,
+    "intervalMs": 100,
+    "warmupSeconds": 5,
+    "measuredSeconds": 60,
+    "stopSecond": 20,
+    "restartSecond": 40,
+    "drainSeconds": 30,
+    "sampleMs": 1000
+  },
+  "status": "complete",
+  "startedAtUtc": "2026-12-24T15:45:50.569Z",
+  "clock": {
+    "before": {
+      "before": 1798127152431,
+      "browser": 1798127152433,
+      "gateway": 1798127152436,
+      "after": 1798127152438,
+      "valid": true
+    },
+    "after": {
+      "before": 1798127220475,
+      "browser": 1798127220476,
+      "gateway": 1798127220479,
+      "after": 1798127220480,
+      "valid": true
+    }
+  },
+  "schedule": {
+    "warmupStart": 1798127153644,
+    "measuredStart": 1798127158644,
+    "measuredEnd": 1798127218644,
+    "drainLimit": 1798127248644
+  },
+  "received": 650,
+  "finishedAtUtc": "2026-12-24T15:47:00.555Z"
+}

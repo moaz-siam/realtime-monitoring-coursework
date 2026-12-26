@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="710" viewBox="0 0 1180 710" role="img" aria-labelledby="title desc">
+<title id="title">Relay integrated monitoring architecture</title>
+<desc id="desc">A RabbitMQ telemetry pipeline feeds one gateway and React shell with three production remotes. The CDN supplies Chart.js, while protected snapshot retrieval reconciles gateway state.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#536d86"/></marker></defs>
+<rect width="1180" height="710" fill="#f6f8fa"/>
+<g font-family="system-ui,sans-serif" fill="#17212e">
+  <text x="28" y="45" font-size="29" font-weight="700">Relay integrated monitoring architecture</text>
+  <text x="28" y="75" font-size="15" fill="#506176">One local telemetry stream and three independently served production remotes</text>
+  <rect x="28" y="111" width="1124" height="186" rx="9" fill="#edf2f7" stroke="#c4d2e1"/>
+  <text x="46" y="140" font-size="16" font-weight="700">Lab 07 · Confirmed event pipeline</text>
+  <g fill="#fff" stroke="#a5b7ce">
+    <rect x="47" y="180" width="157" height="71" rx="6"/><rect x="235" y="180" width="155" height="71" rx="6"/>
+    <rect x="427" y="153" width="172" height="52" rx="6"/><rect x="427" y="224" width="172" height="52" rx="6"/>
+    <rect x="632" y="153" width="178" height="52" rx="6"/><rect x="632" y="224" width="178" height="52" rx="6"/>
+    <rect x="848" y="180" width="117" height="71" rx="6"/><rect x="998" y="180" width="136" height="71" rx="6"/>
+  </g>
+  <g font-size="14" text-anchor="middle" font-weight="650">
+    <text x="125" y="207">NestJS producer</text><text x="313" y="207">RabbitMQ fanout</text>
+    <text x="513" y="177">Analytics queue</text><text x="513" y="247">Alerts queue</text>
+    <text x="721" y="177">Analytics worker</text><text x="721" y="247">Alerts worker</text>
+    <text x="906" y="207">Result queue</text><text x="1066" y="207">Gateway</text>
+  </g>
+  <g font-size="12" text-anchor="middle" fill="#506176">
+    <text x="125" y="231">Seeded telemetry</text><text x="313" y="231">Durable exchange</text>
+    <text x="513" y="194">Durable</text><text x="513" y="265">Durable</text>
+    <text x="721" y="194">Journal → confirm → ack</text><text x="721" y="265">Journal → confirm → ack</text>
+    <text x="906" y="231">Durable</text><text x="1066" y="224">Join by event ID</text><text x="1066" y="241">Ordered cursor</text>
+  </g>
+  <g fill="none" stroke="#536d86" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M204 215H235"/><path d="M390 215H409V179H427"/><path d="M390 215H409V250H427"/>
+    <path d="M599 179H632"/><path d="M599 250H632"/><path d="M810 179H829V215H848"/><path d="M810 250H829V215H848"/><path d="M965 215H998"/>
+  </g>
+  <rect x="28" y="346" width="358" height="148" rx="9" fill="#fff" stroke="#a5b7ce"/>
+  <text x="46" y="373" font-size="16" font-weight="700">Lab 03 · Executable asset delivery</text>
+  <text x="46" y="402" font-size="14">jsDelivr · Chart.js 4.5.1 · SRI</text>
+  <text x="46" y="425" font-size="14">Local fallback · same verified bytes</text>
+  <text x="46" y="468" fill="#506176" font-size="13">Chart assets travel separately from telemetry.</text>
+  <rect x="413" y="346" width="300" height="148" rx="9" fill="#fff" stroke="#a5b7ce"/>
+  <text x="431" y="373" font-size="16" font-weight="700">Lab 08 · Protected snapshot</text>
+  <text x="431" y="402" font-size="14">Canonical GET /api/snapshot</text>
+  <text x="431" y="425" font-size="14">Abort · bounded retry · cache fallback</text>
+  <text x="431" y="468" fill="#506176" font-size="13">Merge fresh state by stream and cursor.</text>
+  <rect x="742" y="346" width="410" height="148" rx="9" fill="#fff" stroke="#a5b7ce"/>
+  <text x="762" y="373" font-size="16" font-weight="700">Lab 02 · React shell, one live transport</text>
+  <text x="762" y="402" font-size="14">WebSocket (default), SSE or REST polling</text>
+  <text x="762" y="425" font-size="14">Replay from cursor and reconcile gaps</text>
+  <text x="762" y="468" fill="#506176" font-size="13">Share the same bounded telemetry view.</text>
+  <rect x="28" y="540" width="1124" height="113" rx="9" fill="#edf2f7" stroke="#c4d2e1"/>
+  <text x="46" y="567" font-size="16" font-weight="700">Lab 04 · Independent federation production artifacts</text>
+  <g fill="#fff" stroke="#a5b7ce"><rect x="47" y="585" width="344" height="47" rx="6"/><rect x="415" y="585" width="343" height="47" rx="6"/><rect x="782" y="585" width="349" height="47" rx="6"/></g>
+  <g text-anchor="middle" font-size="14" font-weight="650">
+    <text x="219" y="613">Monitoring · :4371</text><text x="586" y="613">Analytics · :4372</text><text x="956" y="613">Alerts · :4373</text>
+  </g>
+  <g fill="none" stroke="#536d86" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M1066 251V346"/><path d="M1041 251V321H572V346" stroke-dasharray="5 4"/>
+    <path d="M713 420H742" stroke-dasharray="5 4"/><path d="M182 494V517H487V585" stroke-dasharray="5 4"/>
+    <path d="M1004 494V511H240V585"/><path d="M870 511V528H639V585"/><path d="M1004 511V585"/>
+  </g>
+  <text x="28" y="687" font-size="13" fill="#506176">Solid · live telemetry or read model     Dashed · isolated asset or snapshot request path</text>
+</g></svg>

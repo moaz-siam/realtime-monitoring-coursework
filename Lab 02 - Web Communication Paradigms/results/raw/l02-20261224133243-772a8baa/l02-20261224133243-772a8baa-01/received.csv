@@ -1,0 +1,1 @@
+runId,transport,eventId,sequence,cursor,deliveryIndex,producedAtEpochMs,receivedAtEpochMs,receiptElapsedMs,latencyMs,duplicate

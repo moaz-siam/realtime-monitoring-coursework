@@ -1,0 +1,4 @@
+transport,repetitions,measuredSeconds,emitted,unique,duplicates,late,missing,unexpected,invalidLatency,requests,requestsBeforeWindow,requestsAfterWindow,persistentAtStart,persistentOpens,persistentCloses,persistentSessionsTotal,messages,eventsInMessages,jsonBytes,appBytes,samples,meanMs,medianMs,p95Ms,minMs,maxMs,jsonBytesPerSec,appBytesPerSec
+rest,3,180,180,180,0,0,0,0,0,180,15,6,0,0,0,0,180,180,57075,57075,180,503.4111111111111,504,755,251,755,317.0833333333333,317.0833333333333
+sse,3,180,180,180,0,0,0,0,0,0,3,0,3,0,0,3,180,180,56715,59403,180,0.6777777777777778,1,1,0,4,315.0833333333333,330.01666666666665
+ws,3,180,180,180,0,0,0,0,0,0,3,0,3,0,0,3,180,180,56715,56715,180,0.5555555555555556,0,1,0,4,315.0833333333333,315.0833333333333

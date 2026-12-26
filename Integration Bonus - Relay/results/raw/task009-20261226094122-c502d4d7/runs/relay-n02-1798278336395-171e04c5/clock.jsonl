@@ -1,0 +1,10 @@
+{"label":"before","before":1798278356994,"after":1798278357002,"epochMs":1798278357000,"monotonicEpochMs":1798278357000.7998,"hostBracketMs":8}
+{"label":"before","before":1798278357004,"after":1798278357008,"epochMs":1798278357007,"monotonicEpochMs":1798278357006.9,"hostBracketMs":4}
+{"label":"before","before":1798278357008,"after":1798278357019,"epochMs":1798278357014,"monotonicEpochMs":1798278357014.2998,"hostBracketMs":11}
+{"label":"before","before":1798278357019,"after":1798278357028,"epochMs":1798278357026,"monotonicEpochMs":1798278357026.7998,"hostBracketMs":9}
+{"label":"before","before":1798278357028,"after":1798278357030,"epochMs":1798278357029,"monotonicEpochMs":1798278357029.2998,"hostBracketMs":2}
+{"label":"after-drain","before":1798278432533,"after":1798278432542,"epochMs":1798278432538,"monotonicEpochMs":1798278432538.5,"hostBracketMs":9}
+{"label":"after-drain","before":1798278432542,"after":1798278432549,"epochMs":1798278432545,"monotonicEpochMs":1798278432545.4,"hostBracketMs":7}
+{"label":"after-drain","before":1798278432551,"after":1798278432554,"epochMs":1798278432553,"monotonicEpochMs":1798278432553.2998,"hostBracketMs":3}
+{"label":"after-drain","before":1798278432555,"after":1798278432568,"epochMs":1798278432562,"monotonicEpochMs":1798278432562.4,"hostBracketMs":13}
+{"label":"after-drain","before":1798278432568,"after":1798278432579,"epochMs":1798278432578,"monotonicEpochMs":1798278432578.5,"hostBracketMs":11}

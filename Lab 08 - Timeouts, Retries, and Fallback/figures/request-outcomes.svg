@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="415" viewBox="0 0 680 415" role="img" aria-labelledby="title subtitle">
+<title id="title">Fresh results and failures by fetch mode</title>
+<desc id="subtitle">20 requests per mode. Stale fallback is a breakdown of failed requests.</desc>
+<rect width="680" height="415" fill="#f4f7fa"/>
+<g font-family="system-ui,sans-serif" fill="#172c40">
+<text x="20" y="33" font-size="25" font-weight="700">Snapshot reliability</text>
+<text x="20" y="56" font-size="15">20 paired logical requests per mode</text>
+<text x="20" y="93" font-size="18" font-weight="700">Without protection</text>
+<text x="20" y="263" font-size="18" font-weight="700">With protection</text>
+<text x="20" y="126" font-size="15">Fresh successes</text><rect x="209" y="110" width="340" height="22" rx="3" fill="#176960"/><text x="561" y="126" font-size="16" font-weight="700">17</text>
+<text x="20" y="162" font-size="15">No fresh result</text><rect x="209" y="146" width="60" height="22" rx="3" fill="#a64032"/><text x="281" y="162" font-size="16" font-weight="700">3</text>
+<text x="20" y="198" font-size="15">Of failures: stale fallback</text><rect x="209" y="182" width="0" height="22" rx="3" fill="#69551a"/><text x="221" y="198" font-size="16" font-weight="700">0</text>
+<text x="20" y="296" font-size="15">Fresh successes</text><rect x="209" y="280" width="400" height="22" rx="3" fill="#176960"/><text x="621" y="296" font-size="16" font-weight="700">20</text>
+<text x="20" y="332" font-size="15">No fresh result</text><rect x="209" y="316" width="0" height="22" rx="3" fill="#a64032"/><text x="221" y="332" font-size="16" font-weight="700">0</text>
+<text x="20" y="368" font-size="15">Of failures: stale fallback</text><rect x="209" y="352" width="0" height="22" rx="3" fill="#69551a"/><text x="221" y="368" font-size="16" font-weight="700">0</text>
+<text x="20" y="399" font-size="14">Offline scenarios are reported separately.</text>
+</g></svg>

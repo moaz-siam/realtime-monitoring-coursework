@@ -1,0 +1,68 @@
+{
+  "runId": "l08-20261226075615-5f85ddf4",
+  "profile": "benchmark",
+  "startedAt": "2026-12-26T07:56:15.571Z",
+  "build": "production",
+  "command": "node scripts/campaign.mjs benchmark",
+  "os": "PRETTY_NAME=\"Fedora Linux 44 (Workstation Edition)\"",
+  "kernel": "7.3.8-200.fc44.x86_64",
+  "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+  "logicalProcessors": 8,
+  "node": "v24.15.0",
+  "npm": "11.12.1",
+  "versions": {
+    "@nestjs/core": "12.7.6",
+    "react": "19.3.1",
+    "vite": "8.4.6",
+    "typescript": "5.9.3",
+    "playwright": "1.66.1"
+  },
+  "sourceSha256": "30f2c5fb678e44c9fe6d3a81609e222511a21aaf670e9f5d8e57e5906f954260",
+  "sourceFiles": [
+    "backend/main.ts",
+    "backend/schedule.ts",
+    "contracts/snapshot.ts",
+    "frontend/client.ts",
+    "frontend/index.html",
+    "frontend/main.tsx",
+    "frontend/style.css",
+    "package-lock.json",
+    "package.json",
+    "scripts/campaign.mjs",
+    "scripts/summarize.mjs",
+    "tests/lab08.test.mjs",
+    "tsconfig.backend.json",
+    "tsconfig.frontend.json",
+    "vite.config.mts"
+  ],
+  "protocol": {
+    "scenario": "L08-PAIRED",
+    "conditionOrder": [
+      "baseline",
+      "protected"
+    ],
+    "initialization": "separate empty browser contexts, each with one real setup GET for setup-seed",
+    "replacementPolicy": "Never replace individual measured observations. Keep censored trials. Retain any partial or invalid campaign; rerun the complete pair only after a documented operational correction.",
+    "timeBoundary": "Browser performance clock from logical invocation through React terminal DOM commit; no paint guarantee",
+    "offlineMethod": "CDP Network.emulateNetworkConditions on already-loaded Chrome pages",
+    "seed": 202608,
+    "logicalCount": 20,
+    "spacingMs": 250,
+    "delayMs": 1500,
+    "timeoutMs": 1000,
+    "backoffMs": [
+      100,
+      200,
+      400
+    ],
+    "watchdogMs": 10000
+  },
+  "chrome": "159.0.8154.58",
+  "endpoint": "http://127.0.0.1:33065/api/snapshot",
+  "status": "complete",
+  "finishedAt": "2026-12-26T07:56:48.448Z",
+  "backendExit": {
+    "code": null,
+    "signal": "SIGTERM"
+  }
+}

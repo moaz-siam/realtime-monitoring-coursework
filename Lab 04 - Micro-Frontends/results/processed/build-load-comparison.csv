@@ -1,0 +1,3 @@
+variant,count,meanReadyMs,medianReadyMs,minReadyMs,maxReadyMs,deploymentJsFiles,deploymentJsBytes,deploymentUniqueContentHashes,meanInitialJsUrls,meanInitialJsRequests,meanInitialJsEncodedBodyBytes,meanInitialJsTransferBytes
+composed,5,429.839999999851,424.9000000022352,409.69999999925494,470.80000000074506,63,725523,44,41,41,658041,667658
+monolith,5,350.98000000044703,348.80000000074506,343.30000000074506,359,1,223052,1,1,1,223052,223250

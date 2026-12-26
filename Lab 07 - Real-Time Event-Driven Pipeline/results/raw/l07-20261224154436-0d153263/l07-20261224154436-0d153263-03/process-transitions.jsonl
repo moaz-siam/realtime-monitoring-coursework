@@ -1,0 +1,5 @@
+{"consumerId":"gateway","transition":"ready","epochMs":1798127221169,"pid":833580}
+{"consumerId":"analytics","transition":"ready","epochMs":1798127221630,"pid":833589}
+{"consumerId":"alerts","transition":"ready","epochMs":1798127222087,"pid":833598}
+{"consumerId":"producer","transition":"spawned","epochMs":1798127222392,"pid":833678}
+{"consumerId":"producer","transition":"completed","epochMs":1798127288579,"pid":833678}

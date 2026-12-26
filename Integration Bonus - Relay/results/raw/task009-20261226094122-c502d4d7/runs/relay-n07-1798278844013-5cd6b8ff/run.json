@@ -1,0 +1,26 @@
+{
+  "runId": "relay-n07-1798278844013-5cd6b8ff",
+  "mode": "n07",
+  "rate": 25,
+  "count": 1625,
+  "warm": 125,
+  "seed": 202609,
+  "ports": [
+    4370,
+    4371,
+    4372,
+    4373,
+    5688,
+    15688
+  ],
+  "startedAt": "2026-12-26T09:54:04.031Z",
+  "shell": "http://127.0.0.1:4370",
+  "remotes": {
+    "monitoring": "http://127.0.0.1:4371",
+    "analytics": "http://127.0.0.1:4372",
+    "alerts": "http://127.0.0.1:4373"
+  },
+  "node": "v24.15.0",
+  "os": "PRETTY_NAME=\"Fedora Linux 44 (Workstation Edition)\"",
+  "clock": "single Fedora host; epoch millisecond correlation and browser monotonic receipt-to-commit"
+}

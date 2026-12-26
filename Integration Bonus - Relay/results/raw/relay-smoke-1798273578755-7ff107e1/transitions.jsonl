@@ -1,0 +1,5 @@
+{"event":"transport-switch","epochMs":1798273586097,"mode":"rest","pre":18,"post":23}
+{"event":"transport-switch","epochMs":1798273586238,"mode":"sse","pre":23,"post":25}
+{"event":"transport-switch","epochMs":1798273586381,"mode":"ws","pre":25,"post":26}
+{"event":"analytics-stopped","epochMs":1798273586394,"firstStop":1798273586381,"absent":1798273586394}
+{"event":"analytics-restarted","epochMs":1798273588280,"restartRequested":1798273587901,"restartReady":1798273588280,"replacementPid":188351}

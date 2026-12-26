@@ -1,0 +1,81 @@
+{
+  "runId": "l03-20261224140107-23bf0941",
+  "scenarioId": "L03-ORIGIN",
+  "protocolVersion": "1.0-A",
+  "mode": "preflight",
+  "cdnOnly": true,
+  "urls": {
+    "cdn": "https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js",
+    "origin": null
+  },
+  "asset": {
+    "name": "Chart.js",
+    "version": "4.5.1",
+    "distribution": "UMD minified JavaScript",
+    "filename": "chart.umd.min.js",
+    "cdnUrl": "https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js",
+    "decodedBytes": 208522,
+    "sha256": "48444a82d4edcb5bec0f1965faacdde18d9c17db3063d042abada2f705c9f54a",
+    "license": "MIT",
+    "notices": [
+      {
+        "file": "LICENSE-Chart.js.md",
+        "url": "https://cdn.jsdelivr.net/npm/chart.js@4.5.1/LICENSE.md"
+      },
+      {
+        "file": "LICENSE-kurkle-color.md",
+        "url": "https://cdn.jsdelivr.net/npm/@kurkle/color@0.3.2/LICENSE.md"
+      }
+    ]
+  },
+  "policy": {
+    "repetitions": 10,
+    "startSource": "cdn",
+    "attemptsPerSlot": 3,
+    "timeoutMs": 12000,
+    "gapMs": 1000,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    }
+  },
+  "originRouteNote": "Temporary authorized direct origin for the recorded experiment. The listener has been removed. Documentation addresses and port are labels, not live endpoints.",
+  "status": "complete",
+  "startedAtUtc": "2026-12-24T14:01:07.770Z",
+  "finishedAtUtc": "2026-12-24T14:01:11.870Z",
+  "reason": null,
+  "dns": {
+    "cdn": [
+      {
+        "address": "104.16.179.112",
+        "family": 4
+      },
+      {
+        "address": "104.16.180.112",
+        "family": 4
+      },
+      {
+        "address": "2606:4700::6810:b370",
+        "family": 6
+      },
+      {
+        "address": "2606:4700::6810:b470",
+        "family": 6
+      }
+    ]
+  },
+  "accepted": {
+    "cdn": 0,
+    "origin": 0
+  },
+  "environment": {
+    "node": "v24.15.0",
+    "playwright": "1.66.1",
+    "platform": "linux",
+    "release": "7.3.8-200.fc44.x86_64",
+    "architecture": "x64",
+    "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+    "chrome": "159.0.8154.58"
+  },
+  "command": "npm run preflight -- --cdn-only"
+}

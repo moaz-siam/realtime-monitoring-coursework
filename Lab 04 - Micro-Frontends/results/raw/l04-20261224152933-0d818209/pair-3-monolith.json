@@ -1,0 +1,217 @@
+{
+  "trialId": "pair-3-monolith",
+  "pair": 3,
+  "variant": "monolith",
+  "url": "http://127.0.0.1:4314",
+  "startedAtUtc": "2026-12-24T15:29:41.310Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "cacheMode": "fresh context; CDP cache disabled; service workers bypassed",
+  "failure": null,
+  "timing": {
+    "readyMs": 359,
+    "marks": {
+      "module-monitoring-ready": 346.69999999925494,
+      "module-analytics-ready": 346.79999999701977,
+      "module-alerts-ready": 346.79999999701977,
+      "dashboard-ready": 359
+    },
+    "navigationStartEpochMs": 1798126181313,
+    "domContentLoadedMs": 38.19999999925494,
+    "loadEventMs": 38.29999999701977,
+    "revisions": {
+      "monitoring": "1.0.0",
+      "analytics": "1.0.0",
+      "alerts": "1.0.0"
+    }
+  },
+  "requests": [
+    {
+      "requestId": "16103ED322CE113CE010BAB1B4264DC5",
+      "url": "http://127.0.0.1:4314/",
+      "start": 25797.076622,
+      "method": "GET",
+      "initial": true,
+      "status": 200,
+      "responseAt": 25797.08046,
+      "mime": "text/html",
+      "protocol": "http/1.1",
+      "encoding": null,
+      "connectionId": 1368,
+      "connectionReused": true,
+      "diskCache": false,
+      "serviceWorker": false,
+      "prefetchCache": false,
+      "decodedBodyBytes": 398,
+      "encodedBodyBytes": 0,
+      "finish": 25797.079598,
+      "transferBytes": 587
+    },
+    {
+      "requestId": "757673.2",
+      "url": "http://127.0.0.1:4314/assets/index-CNViva37.js",
+      "start": 25797.085453,
+      "method": "GET",
+      "initial": true,
+      "status": 200,
+      "responseAt": 25797.099635,
+      "mime": "text/javascript",
+      "protocol": "http/1.1",
+      "encoding": null,
+      "connectionId": 1368,
+      "connectionReused": true,
+      "diskCache": false,
+      "serviceWorker": false,
+      "prefetchCache": false,
+      "decodedBodyBytes": 223052,
+      "encodedBodyBytes": 223052,
+      "finish": 25797.089788,
+      "transferBytes": 223250
+    },
+    {
+      "requestId": "757673.3",
+      "url": "http://127.0.0.1:4314/assets/index-BzYMXvK4.css",
+      "start": 25797.086374,
+      "method": "GET",
+      "initial": true,
+      "status": 200,
+      "responseAt": 25797.091145,
+      "mime": "text/css",
+      "protocol": "http/1.1",
+      "encoding": null,
+      "connectionId": 1382,
+      "connectionReused": false,
+      "diskCache": false,
+      "serviceWorker": false,
+      "prefetchCache": false,
+      "decodedBodyBytes": 1403,
+      "encodedBodyBytes": 1403,
+      "finish": 25797.09063,
+      "transferBytes": 1592
+    }
+  ],
+  "records": [
+    {
+      "kind": "request",
+      "requestId": "16103ED322CE113CE010BAB1B4264DC5",
+      "url": "http://127.0.0.1:4314/",
+      "start": 25797.076622,
+      "method": "GET",
+      "initial": true
+    },
+    {
+      "kind": "response",
+      "requestId": "16103ED322CE113CE010BAB1B4264DC5",
+      "status": 200,
+      "responseAt": 25797.08046,
+      "mime": "text/html",
+      "protocol": "http/1.1",
+      "encoding": null,
+      "connectionId": 1368,
+      "connectionReused": true,
+      "diskCache": false,
+      "serviceWorker": false,
+      "prefetchCache": false
+    },
+    {
+      "kind": "data",
+      "requestId": "16103ED322CE113CE010BAB1B4264DC5",
+      "timestamp": 25797.085223,
+      "dataLength": 398,
+      "encodedDataLength": 0
+    },
+    {
+      "kind": "request",
+      "requestId": "757673.2",
+      "url": "http://127.0.0.1:4314/assets/index-CNViva37.js",
+      "start": 25797.085453,
+      "method": "GET",
+      "initial": true
+    },
+    {
+      "kind": "request",
+      "requestId": "757673.3",
+      "url": "http://127.0.0.1:4314/assets/index-BzYMXvK4.css",
+      "start": 25797.086374,
+      "method": "GET",
+      "initial": true
+    },
+    {
+      "kind": "response",
+      "requestId": "757673.3",
+      "status": 200,
+      "responseAt": 25797.091145,
+      "mime": "text/css",
+      "protocol": "http/1.1",
+      "encoding": null,
+      "connectionId": 1382,
+      "connectionReused": false,
+      "diskCache": false,
+      "serviceWorker": false,
+      "prefetchCache": false
+    },
+    {
+      "kind": "data",
+      "requestId": "757673.3",
+      "timestamp": 25797.091167,
+      "dataLength": 1403,
+      "encodedDataLength": 0
+    },
+    {
+      "kind": "data",
+      "requestId": "757673.3",
+      "timestamp": 25797.091249,
+      "dataLength": 0,
+      "encodedDataLength": 1403
+    },
+    {
+      "kind": "finished",
+      "requestId": "757673.3",
+      "timestamp": 25797.09063,
+      "encodedDataLength": 1592
+    },
+    {
+      "kind": "finished",
+      "requestId": "16103ED322CE113CE010BAB1B4264DC5",
+      "timestamp": 25797.079598,
+      "encodedDataLength": 587
+    },
+    {
+      "kind": "response",
+      "requestId": "757673.2",
+      "status": 200,
+      "responseAt": 25797.099635,
+      "mime": "text/javascript",
+      "protocol": "http/1.1",
+      "encoding": null,
+      "connectionId": 1368,
+      "connectionReused": true,
+      "diskCache": false,
+      "serviceWorker": false,
+      "prefetchCache": false
+    },
+    {
+      "kind": "data",
+      "requestId": "757673.2",
+      "timestamp": 25797.099667,
+      "dataLength": 223052,
+      "encodedDataLength": 0
+    },
+    {
+      "kind": "data",
+      "requestId": "757673.2",
+      "timestamp": 25797.09979,
+      "dataLength": 0,
+      "encodedDataLength": 223052
+    },
+    {
+      "kind": "finished",
+      "requestId": "757673.2",
+      "timestamp": 25797.089788,
+      "encodedDataLength": 223250
+    }
+  ],
+  "errors": []
+}
