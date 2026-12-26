@@ -1,6 +1,6 @@
 # Relay — Monitoring Console
 
-[Public GitHub source](https://github.com/moaz-siam/realtime-monitoring-coursework/tree/e337adba3e639c8ac068bfa0b042d85912e23d28/Integration%20Bonus%20-%20Relay) · [Repository links](../Repository-Links.md).
+[Public GitHub source](https://github.com/moaz-siam/realtime-monitoring-coursework/tree/master/Integrated%20Monitoring%20System) · [Repository links](../Repository-Links.md).
 
 Integration bonus for Real-Time Distributed Monitoring & Analytics Platform. **TASK-008 functional verification complete.** The console displays simulated service telemetry from one real event pipeline. Formal latency, throughput and recovery results are ready for review. The live assessment remains pending.
 
@@ -11,7 +11,7 @@ Start the following commands at the extracted coursework root. If you are alread
 Prerequisites are Node.js 24, npm, Google Chrome for automation, and a local Docker Engine with Compose. Tested on Fedora 44 with Node.js 24.15.0, Docker Compose 5.8.1 and Chrome 159.0.8154.58. The lockfile uses NestJS 12.7.6, React 19.3.1, TypeScript 5.9.3, Vite 8.4.6, Module Federation Vite 1.26.2, amqplib 2.4.4 and Playwright 1.66.1. The launcher expects the digest-pinned RabbitMQ 4.4.2 management image in Compose to be available locally. Load the pinned image into the local Docker image store if absent, then rerun setup.
 
 ```bash
-cd "Integration Bonus - Relay/source"
+cd "Integrated Monitoring System/source"
 npm ci
 npm run typecheck
 npm run build

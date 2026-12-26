@@ -1,6 +1,6 @@
 # Relay demonstration
 
-1. **Startup, 1 minute.** From integration/source, run npm ci, npm run build and npm start. Open [the dashboard](http://127.0.0.1:4370). The status command npm run status prints actual queue-ready counts, consumer counts and cursor. The terminal command quit stops this project.
+1. **Startup, 1 minute.** From this project’s `source/` directory, run npm ci, npm run build and npm start. Open [the dashboard](http://127.0.0.1:4370). The status command npm run status prints actual queue-ready counts, consumer counts and cursor. The terminal command quit stops this project.
 2. **One event and three transports, 1 minute.** Match an event ID in Monitoring to the Analytics latest-event label and to Alerts when the event triggers a rule. Change WebSocket to REST polling, then SSE and back to WebSocket. Open Network to show the different connections and compare cursors. Shell navigation and filters use one stream.
 3. **CDN and remotes, 1 minute.** Show the Chart.js script request and three remoteEntry.js requests on separate ports. Explain that CDN bytes run the chart. The local asset has the same hash and covers a CDN failure. Use the saved Analytics-only revision proof for redeployment.
 4. **Worker recovery, 1 minute.** In the Relay terminal enter stop analytics. Watch its ready queue rise and Alerts remain active. Enter start analytics, then watch the backlog and pending joins drain. Paired updates can pause when one worker is absent.

@@ -18,7 +18,7 @@ The v1.0 campaign manifest is authoritative for the execution order and the hash
 Launch only when the dataset and machine are available for a complete, sequential formal sequence. Use a new campaign ID for a new pilot or a material protocol or source change.
 
 ```bash
-cd "Integration Bonus - Relay/source"
+cd "Integrated Monitoring System/source"
 npm run typecheck
 npm run build
 npm test
@@ -26,8 +26,8 @@ npm run smoke
 node scripts/task009-campaign.mjs pilot
 node scripts/task009-campaign.mjs run <frozen-campaign-id> --approved
 cd ../..
-python3 -B -m unittest discover -s "Integration Bonus - Relay/analysis" -p 'test_task009_summary.py'
-python3 -B "Integration Bonus - Relay"/analysis/task009_summary.py "Integration Bonus - Relay"/results/raw/<frozen-campaign-id> --output "Integration Bonus - Relay/results/processed" --figures "Integration Bonus - Relay/figures"
+python3 -B -m unittest discover -s "Integrated Monitoring System/analysis" -p 'test_task009_summary.py'
+python3 -B "Integrated Monitoring System"/analysis/task009_summary.py "Integrated Monitoring System"/results/raw/<frozen-campaign-id> --output "Integrated Monitoring System/results/processed" --figures "Integrated Monitoring System/figures"
 ```
 
 The Python summarizer consumes JSON/JSONL from a stopped campaign and regenerates CSV and SVG. It uses Python's standard library for reduction and Matplotlib for figures. Use distinct output and figure paths for comparison with a preserved run. Ongoing or incomplete attempts never enter pooled statistics.
