@@ -1,0 +1,24 @@
+services:
+  rabbitmq:
+    image: rabbitmq:4.4.2-management-alpine@sha256:6d46b6db6905068152b2930d3301ec7a8ab5ed4b287e2c8f57f23c86a338cd5a
+    hostname: relay-broker
+    environment:
+      RABBITMQ_DEFAULT_USER: relay
+      RABBITMQ_DEFAULT_PASS: "${RELAY_PASS:?Use the local campaign launcher}"
+      RABBITMQ_SERVER_ADDITIONAL_ERL_ARGS: "-rabbit collect_statistics_interval 1000 -setcookie ${RELAY_COOKIE:?Use the local campaign launcher}"
+      RABBITMQ_CTL_ERL_ARGS: "-setcookie ${RELAY_COOKIE:?Use the local campaign launcher}"
+    ports:
+      - "127.0.0.1:${RELAY_AMQP_PORT:-5688}:5672"
+      - "127.0.0.1:${RELAY_MANAGEMENT_PORT:-15688}:15672"
+    volumes:
+      - type: volume
+        source: broker-data
+        target: /var/lib/rabbitmq
+        volume:
+          nocopy: true
+    mem_limit: 768m
+    cpus: 2
+    pids_limit: 512
+    restart: "no"
+volumes:
+  broker-data:

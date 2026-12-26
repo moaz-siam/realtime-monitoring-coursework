@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+.vite/
+__pycache__/
+.pytest_cache/
+browser-profile/
+.env
+.env.*
+!.env.example
+*.log
+results/
+figures/

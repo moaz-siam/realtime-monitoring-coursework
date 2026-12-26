@@ -1,0 +1,19 @@
+services:
+  rabbitmq:
+    image: rabbitmq:4.4.2-management-alpine@sha256:6d46b6db6905068152b2930d3301ec7a8ab5ed4b287e2c8f57f23c86a338cd5a
+    hostname: lab07-broker
+    environment:
+      RABBITMQ_DEFAULT_USER: lab07
+      RABBITMQ_DEFAULT_PASS: "${L07_PASS:?Use the local campaign launcher}"
+      RABBITMQ_SERVER_ADDITIONAL_ERL_ARGS: "-rabbit collect_statistics_interval 1000"
+    ports:
+      - "127.0.0.1:${L07_AMQP_PORT:-5677}:5672"
+      - "127.0.0.1:${L07_MANAGEMENT_PORT:-15677}:15672"
+    volumes:
+      - broker-data:/var/lib/rabbitmq
+    mem_limit: 768m
+    cpus: 2
+    pids_limit: 512
+    restart: "no"
+volumes:
+  broker-data:

@@ -1,0 +1,20 @@
+{
+  "name":"coursework-lab-07", "private":true, "type":"module", "engines":{"node":">=24"},
+  "scripts":{
+    "build":"tsc -p tsconfig.backend.json && vite build --config vite.config.mts",
+    "typecheck":"tsc --noEmit -p tsconfig.backend.json && tsc -p tsconfig.frontend.json",
+    "test":"node --test tests/*.test.mjs",
+    "pilot":"node scripts/campaign.mjs pilot",
+    "demo":"node scripts/campaign.mjs demo",
+    "benchmark:lab7":"node scripts/campaign.mjs benchmark",
+    "summarize":"node scripts/summarize.mjs"
+  },
+  "dependencies":{
+    "@nestjs/common":"12.7.6","@nestjs/core":"12.7.6","@nestjs/platform-express":"12.7.6","@nestjs/platform-ws":"12.7.6","@nestjs/websockets":"12.7.6",
+    "amqplib":"2.4.4","react":"19.3.1","react-dom":"19.3.1","reflect-metadata":"0.2.2","rxjs":"7.8.2","ws":"8.23.4"
+  },
+  "devDependencies":{
+    "@types/amqplib":"2.2.1","@types/node":"24.10.1","@types/react":"19.3.4","@types/react-dom":"19.3.0","@types/ws":"8.18.2",
+    "@vitejs/plugin-react":"6.4.0","playwright":"1.66.1","typescript":"5.9.3","vite":"8.4.6"
+  }
+}

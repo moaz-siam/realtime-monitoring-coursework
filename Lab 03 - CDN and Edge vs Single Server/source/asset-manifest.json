@@ -1,0 +1,14 @@
+{
+  "name": "Chart.js",
+  "version": "4.5.1",
+  "distribution": "UMD minified JavaScript",
+  "filename": "chart.umd.min.js",
+  "cdnUrl": "https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js",
+  "decodedBytes": 208522,
+  "sha256": "48444a82d4edcb5bec0f1965faacdde18d9c17db3063d042abada2f705c9f54a",
+  "license": "MIT",
+  "notices": [
+    {"file":"LICENSE-Chart.js.md","url":"https://cdn.jsdelivr.net/npm/chart.js@4.5.1/LICENSE.md"},
+    {"file":"LICENSE-kurkle-color.md","url":"https://cdn.jsdelivr.net/npm/@kurkle/color@0.3.2/LICENSE.md"}
+  ]
+}
